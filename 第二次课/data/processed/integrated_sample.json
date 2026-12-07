@@ -1,0 +1,32 @@
+{
+  "full_name": "D4Vinci/Scrapling",
+  "s1_github": {
+    "language": "Python",
+    "stargazers_count": "107138",
+    "forks_count": "11266",
+    "open_issues_count": "20",
+    "size_kb": "16882",
+    "created_at": "2024-10-13 20:29:53+00:00",
+    "pushed_at": "2026-11-29 21:54:36+00:00",
+    "license": "BSD-3-Clause",
+    "topics_count": "20"
+  },
+  "s2_readme_head": "Effortless Web Scraping for the Modern Web Selection methods &middot; Fetchers &middot; Spiders &middot; Proxy Rotation &middot; CLI &middot; MCP Scrapling is a Python Web Scraping framework that brin",
+  "s2_readme_len": 4000,
+  "s4_pypi": {
+    "pypi_package": "scrapling",
+    "pypi_downloads_last_month": 1490886,
+    "pypi_releases": 56,
+    "pypi_first_release": "2024-10-13T22:02:19"
+  },
+  "merged": {
+    "language": "Python",
+    "age_days": 778,
+    "idle_days": 1,
+    "size_kb": 16882,
+    "readme_words": 541,
+    "has_pypi": 1,
+    "star_q75_by_lang": 90927,
+    "label_hot": 1
+  }
+}

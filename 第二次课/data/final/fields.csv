@@ -1,0 +1,25 @@
+﻿字段,类型,含义,来源,是否入模
+full_name,文本,仓库全名 owner/repo，主键与跨源连接字段,S1,否
+created_at,时间,仓库创建时间（UTC）,S1,否
+language,类别,主语言，8 个目标语言之一,S1,是
+owner_type,类别,账号类型：Organization 或 User,S1,是
+age_days,数值,创建至快照日的天数,S1 派生,是
+size_kb,数值,仓库体积（KB），建模取 log,S1,是
+has_license,0/1,是否声明可识别许可证,S1 派生,是
+topics_count,数值,话题标签数量,S1 派生,是
+desc_len,数值,仓库简述字符数,S1 派生,是
+has_wiki,0/1,是否开启 Wiki,S1,是
+has_pages,0/1,是否部署 Pages,S1,是
+has_discussions,0/1,是否开启 Discussions,S1,是
+readme_words,数值,README 词数，达 4000 字符上限时不再增长,S2 派生,是
+readme_has_install,0/1,README 是否给出安装命令,S2 派生,是
+readme_has_badge,数值,README 中徽章标记数量,S2 派生,是
+readme_truncated,0/1,README 是否达到采集截断上限,S2 派生,是
+readme_missing,0/1,README 是否抓取失败,S2 派生,是
+description_missing,0/1,是否缺少仓库简介,S1 派生,是
+has_npm,0/1,是否在 npm 命中同名包,S3,是
+has_pypi,0/1,是否在 PyPI 命中同名包,S4,是
+stargazers_count,数值,快照时刻星标数，仅用于生成标签,S1,否
+star_q75_by_lang,数值,该仓库所属语言的 75 分位阈值,S1 派生,否
+label_hot,0/1,标签：星标数是否不低于同语言 75 分位,S1 派生,标签
+split,类别,划分标记：train / valid / test,脚本生成,否

@@ -1,0 +1,56 @@
+{
+  "sample": {
+    "空壳仓库": {
+      "字段": [
+        "full_name",
+        "size_kb",
+        "stars",
+        "readme_len",
+        "created_at"
+      ],
+      "处理前": [
+        "keystone2256/spacewar-companion-x64",
+        0,
+        27,
+        2500,
+        "2026-11-30 06:54:02+00:00"
+      ],
+      "处理后": "记录剔除"
+    },
+    "负天数": {
+      "字段": [
+        "full_name",
+        "created_at",
+        "age_days",
+        "idle_days"
+      ],
+      "处理前": [
+        "keystone2256/spacewar-companion-x64",
+        "2026-11-30 06:54:02+00:00",
+        -1,
+        -1
+      ],
+      "处理后": "age_days=0，idle_days=0"
+    },
+    "README 截断": {
+      "字段": [
+        "full_name",
+        "readme_len",
+        "readme_words"
+      ],
+      "处理前": [
+        "expressjs/express",
+        0,
+        0
+      ],
+      "处理后": "readme_missing=1，readme_len/readme_words 置空"
+    }
+  },
+  "log": {
+    "负 age_days": 25,
+    "负 idle_days": 825,
+    "空仓库剔除": 24
+  },
+  "before": 1116,
+  "after": 1092
+}
