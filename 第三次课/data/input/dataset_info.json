@@ -1,0 +1,41 @@
+{
+  "n": 636,
+  "features": [
+    "language",
+    "owner_type",
+    "age_days",
+    "size_kb",
+    "has_license",
+    "topics_count",
+    "desc_len",
+    "has_wiki",
+    "has_pages",
+    "has_discussions",
+    "readme_words",
+    "readme_has_install",
+    "readme_has_badge",
+    "readme_truncated",
+    "readme_missing",
+    "description_missing",
+    "has_npm",
+    "has_pypi"
+  ],
+  "label": "label_hot",
+  "label_rule": "stargazers_count >= 同语言 75 分位（阈值在本数据集上估计）",
+  "threshold": {
+    "C++": 38963.5,
+    "Go": 47123.5,
+    "Java": 30577.0,
+    "JavaScript": 60205.0,
+    "Jupyter Notebook": 10073.75,
+    "Python": 91824.0,
+    "Rust": 45944.0,
+    "TypeScript": 90108.5
+  },
+  "split": {
+    "test": 96,
+    "train": 445,
+    "valid": 95
+  },
+  "seed": 42
+}

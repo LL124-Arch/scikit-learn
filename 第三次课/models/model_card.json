@@ -1,0 +1,48 @@
+{
+  "模型": "随机森林（500 棵树，不限制深度，叶节点最小 1 样本）",
+  "方案": "A 调参后随机森林",
+  "文件": "models/rf_hot_model.joblib",
+  "训练样本": 540,
+  "训练集划分": "train 445 条 + valid 95 条合并重训，test 96 条留作最终测试",
+  "输入字段": [
+    "age_days",
+    "size_kb_log",
+    "topics_count",
+    "desc_len",
+    "readme_words",
+    "readme_has_badge",
+    "has_license",
+    "has_wiki",
+    "has_pages",
+    "has_discussions",
+    "readme_has_install",
+    "readme_truncated",
+    "readme_missing",
+    "description_missing",
+    "has_npm",
+    "has_pypi",
+    "language",
+    "owner_type"
+  ],
+  "输出": "label_hot 为正类的概率，阈值 0.5",
+  "测试集指标": {
+    "准确率": 0.7292,
+    "精确率": 0.6923,
+    "召回率": 0.5,
+    "F1": 0.5806,
+    "ROC_AUC": 0.7539,
+    "PR_AUC": 0.6664,
+    "TP": 18,
+    "FP": 8,
+    "FN": 18,
+    "TN": 52
+  },
+  "运行环境": {
+    "scikit-learn": "1.10.0",
+    "python": "3.13"
+  },
+  "用途": "仓库立项或早期推广时，按已有元数据与 README 判断是否可能达到同语言前 25% 热度",
+  "局限": "样本仅 636 条、8 种语言；Jupyter Notebook 仅 38 条，几乎无法学习；标签在 75 分位附近本身模糊",
+  "阈值": 0.5,
+  "随机种子": 42
+}

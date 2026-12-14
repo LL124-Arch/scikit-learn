@@ -1,0 +1,761 @@
+模型,仓库,语言,真实标签,预测概率,预测标签,是否正确
+多数类参照,18xx-maker/18xx-maker,JavaScript,0,0.0,0,1
+多数类参照,1Panel-dev/CordysCRM,Java,0,0.0,0,1
+多数类参照,2AMLogic/loom,Rust,0,0.0,0,1
+多数类参照,33cn/plugin,Go,0,0.0,0,1
+多数类参照,AlistGo/alist,Go,1,0.0,0,0
+多数类参照,Anil-matcha/suparagent,Python,0,0.0,0,1
+多数类参照,AnswerDotAI/nbdev,Jupyter Notebook,0,0.0,0,1
+多数类参照,Chalarangelo/30-seconds-of-code,JavaScript,1,0.0,0,0
+多数类参照,Chlna6666/Better-Minecraft-Bedrock-Launcher,Rust,0,0.0,0,1
+多数类参照,CyC2018/CS-Notes,JavaScript,1,0.0,0,0
+多数类参照,MisterBooo/LeetCodeAnimation,Java,1,0.0,0,0
+多数类参照,MojiWasp/WordgenMoji,Python,0,0.0,0,1
+多数类参照,Momo707577045/Momo707577045,JavaScript,0,0.0,0,1
+多数类参照,NirDiamant/RAG_Techniques,Jupyter Notebook,1,0.0,0,0
+多数类参照,Nyanyan/Egaroucid,C++,0,0.0,0,1
+多数类参照,QuantumNous/new-api,Go,1,0.0,0,0
+多数类参照,SerenityOS/serenity,C++,0,0.0,0,1
+多数类参照,SudoKillMe/vscode-extensions-open-in-browser,JavaScript,0,0.0,0,1
+多数类参照,SunshineStream/Sunshine,C++,1,0.0,0,0
+多数类参照,TeamNewPipe/NewPipe,Java,1,0.0,0,0
+多数类参照,TelegramMessenger/Telegram-Android,Java,0,0.0,0,1
+多数类参照,The-Vibe-Company/quivr,Go,0,0.0,0,1
+多数类参照,TheLastBen/fast-stable-diffusion,Python,0,0.0,0,1
+多数类参照,WeiGiegie/666,JavaScript,0,0.0,0,1
+多数类参照,WeiJiuQi/SuCo,C++,0,0.0,0,1
+多数类参照,WerWolv/ImHex,C++,1,0.0,0,0
+多数类参照,al1brn/geonodes,Python,0,0.0,0,1
+多数类参照,amd/gaia,Python,0,0.0,0,1
+多数类参照,ant-design/ant-design,TypeScript,1,0.0,0,0
+多数类参照,apache/paimon,Java,0,0.0,0,1
+多数类参照,apache/rocketmq-dashboard,Java,0,0.0,0,1
+多数类参照,apolloconfig/apollo,Java,0,0.0,0,1
+多数类参照,aristocratos/btop,C++,0,0.0,0,1
+多数类参照,astral-sh/ruff,Rust,1,0.0,0,0
+多数类参照,astrapi69/mystic-crypt,Java,0,0.0,0,1
+多数类参照,avikds/Kaggle-Notebooks-Avik,Jupyter Notebook,0,0.0,0,1
+多数类参照,barry-ran/QtScrcpy,C++,0,0.0,0,1
+多数类参照,bevyengine/bevy,Rust,1,0.0,0,0
+多数类参照,bitcoin/bitcoin,C++,1,0.0,0,0
+多数类参照,cerulion-inc/cerulion,Rust,0,0.0,0,1
+多数类参照,codenameone/CodenameOne,Java,0,0.0,0,1
+多数类参照,commandoperator/cmdop-djangocfg,TypeScript,0,0.0,0,1
+多数类参照,dTrippers/mollulog,TypeScript,0,0.0,0,1
+多数类参照,dani-garcia/vaultwarden,Rust,1,0.0,0,0
+多数类参照,deepseek-ai/DeepSeek-V3,Python,1,0.0,0,0
+多数类参照,diefenbach/django-lfs,Python,0,0.0,0,1
+多数类参照,dnote/dnote,Go,0,0.0,0,1
+多数类参照,donnemartin/system-design-primer,Python,1,0.0,0,0
+多数类参照,duckdb/duckdb,C++,1,0.0,0,0
+多数类参照,enonic/xp,Java,0,0.0,0,1
+多数类参照,etcd-io/etcd,Go,1,0.0,0,0
+多数类参照,expressjs/express,JavaScript,1,0.0,0,0
+多数类参照,fastapi/fastapi,Python,1,0.0,0,0
+多数类参照,fchollet/deep-learning-with-python-notebooks,Jupyter Notebook,1,0.0,0,0
+多数类参照,firecrawl/firecrawl,TypeScript,1,0.0,0,0
+多数类参照,garrydu/Minijmp,Python,0,0.0,0,1
+多数类参照,gitroomhq/postiz-app,TypeScript,0,0.0,0,1
+多数类参照,golang/go,Go,1,0.0,0,0
+多数类参照,google-gemini/gemini-cli,TypeScript,1,0.0,0,0
+多数类参照,google/googletest,C++,1,0.0,0,0
+多数类参照,goptics/sqliteq,Go,0,0.0,0,1
+多数类参照,goptics/varmq,Go,0,0.0,0,1
+多数类参照,h5bp/html5-boilerplate,JavaScript,0,0.0,0,1
+多数类参照,harry0703/MoneyPrinterTurbo,Python,1,0.0,0,0
+多数类参照,harttle/liquidjs,TypeScript,0,0.0,0,1
+多数类参照,huihut/interview,C++,0,0.0,0,1
+多数类参照,hunghg255/hunghg255,JavaScript,0,0.0,0,1
+多数类参照,kestra-io/kestra,Java,0,0.0,0,1
+多数类参照,lfnovo/open-notebook,TypeScript,0,0.0,0,1
+多数类参照,macro-inc/macro,Rust,0,0.0,0,1
+多数类参照,macrozheng/mall,Java,1,0.0,0,0
+多数类参照,mermaid-js/mermaid,TypeScript,1,0.0,0,0
+多数类参照,meta/rocksdb,C++,0,0.0,0,1
+多数类参照,mui/material-ui,JavaScript,1,0.0,0,0
+多数类参照,netdata/netdata,Go,1,0.0,0,0
+多数类参照,nodejs/node,JavaScript,1,0.0,0,0
+多数类参照,objectionary/hone-maven-plugin,Java,0,0.0,0,1
+多数类参照,oceanbase/powercontext,Python,0,0.0,0,1
+多数类参照,openai/openai-python,Python,0,0.0,0,1
+多数类参照,opendatalab/MinerU,Python,0,0.0,0,1
+多数类参照,opengovsg/FormSG,TypeScript,0,0.0,0,1
+多数类参照,openvinotoolkit/openvino,C++,0,0.0,0,1
+多数类参照,patternfly-java/patternfly-java,Java,0,0.0,0,1
+多数类参照,rolling-panda-san/notebooks,Jupyter Notebook,0,0.0,0,1
+多数类参照,rust-lang/rust,Rust,1,0.0,0,0
+多数类参照,schollz/croc,Go,0,0.0,0,1
+多数类参照,sharkdp/bat,Rust,1,0.0,0,0
+多数类参照,sherlock-project/sherlock,Python,1,0.0,0,0
+多数类参照,sixban6/singctl,Go,0,0.0,0,1
+多数类参照,skylot/jadx,Java,1,0.0,0,0
+多数类参照,spring-projects/spring-boot,Java,1,0.0,0,0
+多数类参照,storytold/artcraft,Rust,0,0.0,0,1
+多数类参照,vitejs/vite,TypeScript,0,0.0,0,1
+多数类参照,zhangjszs/HUAT-kerwin-labwork,Java,0,0.0,0,1
+多数类参照,zimingttkx/AI-Practices,Jupyter Notebook,0,0.0,0,1
+逻辑回归,18xx-maker/18xx-maker,JavaScript,0,0.2864,0,1
+逻辑回归,1Panel-dev/CordysCRM,Java,0,0.1709,0,1
+逻辑回归,2AMLogic/loom,Rust,0,0.5239,1,0
+逻辑回归,33cn/plugin,Go,0,0.3855,0,1
+逻辑回归,AlistGo/alist,Go,1,0.2627,0,0
+逻辑回归,Anil-matcha/suparagent,Python,0,0.1434,0,1
+逻辑回归,AnswerDotAI/nbdev,Jupyter Notebook,0,0.2686,0,1
+逻辑回归,Chalarangelo/30-seconds-of-code,JavaScript,1,0.4447,0,0
+逻辑回归,Chlna6666/Better-Minecraft-Bedrock-Launcher,Rust,0,0.1165,0,1
+逻辑回归,CyC2018/CS-Notes,JavaScript,1,0.3703,0,0
+逻辑回归,MisterBooo/LeetCodeAnimation,Java,1,0.2137,0,0
+逻辑回归,MojiWasp/WordgenMoji,Python,0,0.1049,0,1
+逻辑回归,Momo707577045/Momo707577045,JavaScript,0,0.1355,0,1
+逻辑回归,NirDiamant/RAG_Techniques,Jupyter Notebook,1,0.1424,0,0
+逻辑回归,Nyanyan/Egaroucid,C++,0,0.2148,0,1
+逻辑回归,QuantumNous/new-api,Go,1,0.3331,0,0
+逻辑回归,SerenityOS/serenity,C++,0,0.3825,0,1
+逻辑回归,SudoKillMe/vscode-extensions-open-in-browser,JavaScript,0,0.0878,0,1
+逻辑回归,SunshineStream/Sunshine,C++,1,0.2969,0,0
+逻辑回归,TeamNewPipe/NewPipe,Java,1,0.5313,1,1
+逻辑回归,TelegramMessenger/Telegram-Android,Java,0,0.5252,1,0
+逻辑回归,The-Vibe-Company/quivr,Go,0,0.396,0,1
+逻辑回归,TheLastBen/fast-stable-diffusion,Python,0,0.5848,1,0
+逻辑回归,WeiGiegie/666,JavaScript,0,0.0234,0,1
+逻辑回归,WeiJiuQi/SuCo,C++,0,0.0143,0,1
+逻辑回归,WerWolv/ImHex,C++,1,0.1,0,0
+逻辑回归,al1brn/geonodes,Python,0,0.1867,0,1
+逻辑回归,amd/gaia,Python,0,0.4033,0,1
+逻辑回归,ant-design/ant-design,TypeScript,1,0.3159,0,0
+逻辑回归,apache/paimon,Java,0,0.1662,0,1
+逻辑回归,apache/rocketmq-dashboard,Java,0,0.0751,0,1
+逻辑回归,apolloconfig/apollo,Java,0,0.3797,0,1
+逻辑回归,aristocratos/btop,C++,0,0.1694,0,1
+逻辑回归,astral-sh/ruff,Rust,1,0.7767,1,1
+逻辑回归,astrapi69/mystic-crypt,Java,0,0.2337,0,1
+逻辑回归,avikds/Kaggle-Notebooks-Avik,Jupyter Notebook,0,0.2111,0,1
+逻辑回归,barry-ran/QtScrcpy,C++,0,0.2448,0,1
+逻辑回归,bevyengine/bevy,Rust,1,0.6456,1,1
+逻辑回归,bitcoin/bitcoin,C++,1,0.6544,1,1
+逻辑回归,cerulion-inc/cerulion,Rust,0,0.4084,0,1
+逻辑回归,codenameone/CodenameOne,Java,0,0.4688,0,1
+逻辑回归,commandoperator/cmdop-djangocfg,TypeScript,0,0.3143,0,1
+逻辑回归,dTrippers/mollulog,TypeScript,0,0.27,0,1
+逻辑回归,dani-garcia/vaultwarden,Rust,1,0.7362,1,1
+逻辑回归,deepseek-ai/DeepSeek-V3,Python,1,0.0705,0,0
+逻辑回归,diefenbach/django-lfs,Python,0,0.7057,1,0
+逻辑回归,dnote/dnote,Go,0,0.6206,1,0
+逻辑回归,donnemartin/system-design-primer,Python,1,0.3749,0,0
+逻辑回归,duckdb/duckdb,C++,1,0.6215,1,1
+逻辑回归,enonic/xp,Java,0,0.5836,1,0
+逻辑回归,etcd-io/etcd,Go,1,0.8475,1,1
+逻辑回归,expressjs/express,JavaScript,1,0.7033,1,1
+逻辑回归,fastapi/fastapi,Python,1,0.6132,1,1
+逻辑回归,fchollet/deep-learning-with-python-notebooks,Jupyter Notebook,1,0.2285,0,0
+逻辑回归,firecrawl/firecrawl,TypeScript,1,0.5061,1,1
+逻辑回归,garrydu/Minijmp,Python,0,0.0836,0,1
+逻辑回归,gitroomhq/postiz-app,TypeScript,0,0.3225,0,1
+逻辑回归,golang/go,Go,1,0.8257,1,1
+逻辑回归,google-gemini/gemini-cli,TypeScript,1,0.3168,0,0
+逻辑回归,google/googletest,C++,1,0.3103,0,0
+逻辑回归,goptics/sqliteq,Go,0,0.0649,0,1
+逻辑回归,goptics/varmq,Go,0,0.2827,0,1
+逻辑回归,h5bp/html5-boilerplate,JavaScript,0,0.8579,1,0
+逻辑回归,harry0703/MoneyPrinterTurbo,Python,1,0.277,0,0
+逻辑回归,harttle/liquidjs,TypeScript,0,0.4803,0,1
+逻辑回归,huihut/interview,C++,0,0.0475,0,1
+逻辑回归,hunghg255/hunghg255,JavaScript,0,0.227,0,1
+逻辑回归,kestra-io/kestra,Java,0,0.2038,0,1
+逻辑回归,lfnovo/open-notebook,TypeScript,0,0.0202,0,1
+逻辑回归,macro-inc/macro,Rust,0,0.522,1,0
+逻辑回归,macrozheng/mall,Java,1,0.1743,0,0
+逻辑回归,mermaid-js/mermaid,TypeScript,1,0.7604,1,1
+逻辑回归,meta/rocksdb,C++,0,0.4887,0,1
+逻辑回归,mui/material-ui,JavaScript,1,0.7696,1,1
+逻辑回归,netdata/netdata,Go,1,0.7217,1,1
+逻辑回归,nodejs/node,JavaScript,1,0.78,1,1
+逻辑回归,objectionary/hone-maven-plugin,Java,0,0.0666,0,1
+逻辑回归,oceanbase/powercontext,Python,0,0.2078,0,1
+逻辑回归,openai/openai-python,Python,0,0.5639,1,0
+逻辑回归,opendatalab/MinerU,Python,0,0.2531,0,1
+逻辑回归,opengovsg/FormSG,TypeScript,0,0.6625,1,0
+逻辑回归,openvinotoolkit/openvino,C++,0,0.5669,1,0
+逻辑回归,patternfly-java/patternfly-java,Java,0,0.3333,0,1
+逻辑回归,rolling-panda-san/notebooks,Jupyter Notebook,0,0.6409,1,0
+逻辑回归,rust-lang/rust,Rust,1,0.9471,1,1
+逻辑回归,schollz/croc,Go,0,0.3713,0,1
+逻辑回归,sharkdp/bat,Rust,1,0.6787,1,1
+逻辑回归,sherlock-project/sherlock,Python,1,0.3663,0,0
+逻辑回归,sixban6/singctl,Go,0,0.0439,0,1
+逻辑回归,skylot/jadx,Java,1,0.3932,0,0
+逻辑回归,spring-projects/spring-boot,Java,1,0.3804,0,0
+逻辑回归,storytold/artcraft,Rust,0,0.6019,1,0
+逻辑回归,vitejs/vite,TypeScript,0,0.5829,1,0
+逻辑回归,zhangjszs/HUAT-kerwin-labwork,Java,0,0.0913,0,1
+逻辑回归,zimingttkx/AI-Practices,Jupyter Notebook,0,0.1525,0,1
+K 近邻,18xx-maker/18xx-maker,JavaScript,0,0.2,0,1
+K 近邻,1Panel-dev/CordysCRM,Java,0,0.2,0,1
+K 近邻,2AMLogic/loom,Rust,0,0.0,0,1
+K 近邻,33cn/plugin,Go,0,0.2,0,1
+K 近邻,AlistGo/alist,Go,1,0.0,0,0
+K 近邻,Anil-matcha/suparagent,Python,0,0.0,0,1
+K 近邻,AnswerDotAI/nbdev,Jupyter Notebook,0,0.4,0,1
+K 近邻,Chalarangelo/30-seconds-of-code,JavaScript,1,0.6,1,1
+K 近邻,Chlna6666/Better-Minecraft-Bedrock-Launcher,Rust,0,0.2,0,1
+K 近邻,CyC2018/CS-Notes,JavaScript,1,0.4,0,0
+K 近邻,MisterBooo/LeetCodeAnimation,Java,1,0.4,0,0
+K 近邻,MojiWasp/WordgenMoji,Python,0,0.2,0,1
+K 近邻,Momo707577045/Momo707577045,JavaScript,0,0.0,0,1
+K 近邻,NirDiamant/RAG_Techniques,Jupyter Notebook,1,0.4,0,0
+K 近邻,Nyanyan/Egaroucid,C++,0,0.0,0,1
+K 近邻,QuantumNous/new-api,Go,1,1.0,1,1
+K 近邻,SerenityOS/serenity,C++,0,0.8,1,0
+K 近邻,SudoKillMe/vscode-extensions-open-in-browser,JavaScript,0,0.2,0,1
+K 近邻,SunshineStream/Sunshine,C++,1,0.4,0,0
+K 近邻,TeamNewPipe/NewPipe,Java,1,0.8,1,1
+K 近邻,TelegramMessenger/Telegram-Android,Java,0,0.8,1,0
+K 近邻,The-Vibe-Company/quivr,Go,0,0.6,1,0
+K 近邻,TheLastBen/fast-stable-diffusion,Python,0,0.4,0,1
+K 近邻,WeiGiegie/666,JavaScript,0,0.0,0,1
+K 近邻,WeiJiuQi/SuCo,C++,0,0.0,0,1
+K 近邻,WerWolv/ImHex,C++,1,0.6,1,1
+K 近邻,al1brn/geonodes,Python,0,0.2,0,1
+K 近邻,amd/gaia,Python,0,0.6,1,0
+K 近邻,ant-design/ant-design,TypeScript,1,0.2,0,0
+K 近邻,apache/paimon,Java,0,0.4,0,1
+K 近邻,apache/rocketmq-dashboard,Java,0,0.0,0,1
+K 近邻,apolloconfig/apollo,Java,0,0.2,0,1
+K 近邻,aristocratos/btop,C++,0,0.2,0,1
+K 近邻,astral-sh/ruff,Rust,1,0.8,1,1
+K 近邻,astrapi69/mystic-crypt,Java,0,0.6,1,0
+K 近邻,avikds/Kaggle-Notebooks-Avik,Jupyter Notebook,0,0.2,0,1
+K 近邻,barry-ran/QtScrcpy,C++,0,0.6,1,0
+K 近邻,bevyengine/bevy,Rust,1,0.8,1,1
+K 近邻,bitcoin/bitcoin,C++,1,1.0,1,1
+K 近邻,cerulion-inc/cerulion,Rust,0,0.2,0,1
+K 近邻,codenameone/CodenameOne,Java,0,0.6,1,0
+K 近邻,commandoperator/cmdop-djangocfg,TypeScript,0,0.0,0,1
+K 近邻,dTrippers/mollulog,TypeScript,0,0.2,0,1
+K 近邻,dani-garcia/vaultwarden,Rust,1,0.6,1,1
+K 近邻,deepseek-ai/DeepSeek-V3,Python,1,0.2,0,0
+K 近邻,diefenbach/django-lfs,Python,0,0.6,1,0
+K 近邻,dnote/dnote,Go,0,0.4,0,1
+K 近邻,donnemartin/system-design-primer,Python,1,0.6,1,1
+K 近邻,duckdb/duckdb,C++,1,0.6,1,1
+K 近邻,enonic/xp,Java,0,0.6,1,0
+K 近邻,etcd-io/etcd,Go,1,0.8,1,1
+K 近邻,expressjs/express,JavaScript,1,0.6,1,1
+K 近邻,fastapi/fastapi,Python,1,0.8,1,1
+K 近邻,fchollet/deep-learning-with-python-notebooks,Jupyter Notebook,1,0.2,0,0
+K 近邻,firecrawl/firecrawl,TypeScript,1,0.6,1,1
+K 近邻,garrydu/Minijmp,Python,0,0.0,0,1
+K 近邻,gitroomhq/postiz-app,TypeScript,0,0.6,1,0
+K 近邻,golang/go,Go,1,0.8,1,1
+K 近邻,google-gemini/gemini-cli,TypeScript,1,0.6,1,1
+K 近邻,google/googletest,C++,1,0.6,1,1
+K 近邻,goptics/sqliteq,Go,0,0.0,0,1
+K 近邻,goptics/varmq,Go,0,0.6,1,0
+K 近邻,h5bp/html5-boilerplate,JavaScript,0,0.6,1,0
+K 近邻,harry0703/MoneyPrinterTurbo,Python,1,0.8,1,1
+K 近邻,harttle/liquidjs,TypeScript,0,0.6,1,0
+K 近邻,huihut/interview,C++,0,0.0,0,1
+K 近邻,hunghg255/hunghg255,JavaScript,0,0.4,0,1
+K 近邻,kestra-io/kestra,Java,0,0.6,1,0
+K 近邻,lfnovo/open-notebook,TypeScript,0,0.2,0,1
+K 近邻,macro-inc/macro,Rust,0,1.0,1,0
+K 近邻,macrozheng/mall,Java,1,0.6,1,1
+K 近邻,mermaid-js/mermaid,TypeScript,1,0.4,0,0
+K 近邻,meta/rocksdb,C++,0,0.6,1,0
+K 近邻,mui/material-ui,JavaScript,1,0.4,0,0
+K 近邻,netdata/netdata,Go,1,0.8,1,1
+K 近邻,nodejs/node,JavaScript,1,0.8,1,1
+K 近邻,objectionary/hone-maven-plugin,Java,0,0.2,0,1
+K 近邻,oceanbase/powercontext,Python,0,1.0,1,0
+K 近邻,openai/openai-python,Python,0,0.6,1,0
+K 近邻,opendatalab/MinerU,Python,0,0.6,1,0
+K 近邻,opengovsg/FormSG,TypeScript,0,0.6,1,0
+K 近邻,openvinotoolkit/openvino,C++,0,0.4,0,1
+K 近邻,patternfly-java/patternfly-java,Java,0,0.8,1,0
+K 近邻,rolling-panda-san/notebooks,Jupyter Notebook,0,0.2,0,1
+K 近邻,rust-lang/rust,Rust,1,1.0,1,1
+K 近邻,schollz/croc,Go,0,0.4,0,1
+K 近邻,sharkdp/bat,Rust,1,0.4,0,0
+K 近邻,sherlock-project/sherlock,Python,1,0.4,0,0
+K 近邻,sixban6/singctl,Go,0,0.0,0,1
+K 近邻,skylot/jadx,Java,1,0.4,0,0
+K 近邻,spring-projects/spring-boot,Java,1,0.6,1,1
+K 近邻,storytold/artcraft,Rust,0,1.0,1,0
+K 近邻,vitejs/vite,TypeScript,0,0.8,1,0
+K 近邻,zhangjszs/HUAT-kerwin-labwork,Java,0,0.0,0,1
+K 近邻,zimingttkx/AI-Practices,Jupyter Notebook,0,0.4,0,1
+决策树,18xx-maker/18xx-maker,JavaScript,0,0.0,0,1
+决策树,1Panel-dev/CordysCRM,Java,0,0.0,0,1
+决策树,2AMLogic/loom,Rust,0,0.0,0,1
+决策树,33cn/plugin,Go,0,1.0,1,0
+决策树,AlistGo/alist,Go,1,0.0,0,0
+决策树,Anil-matcha/suparagent,Python,0,0.0,0,1
+决策树,AnswerDotAI/nbdev,Jupyter Notebook,0,0.0,0,1
+决策树,Chalarangelo/30-seconds-of-code,JavaScript,1,1.0,1,1
+决策树,Chlna6666/Better-Minecraft-Bedrock-Launcher,Rust,0,0.0,0,1
+决策树,CyC2018/CS-Notes,JavaScript,1,1.0,1,1
+决策树,MisterBooo/LeetCodeAnimation,Java,1,1.0,1,1
+决策树,MojiWasp/WordgenMoji,Python,0,0.0,0,1
+决策树,Momo707577045/Momo707577045,JavaScript,0,0.0,0,1
+决策树,NirDiamant/RAG_Techniques,Jupyter Notebook,1,0.0,0,0
+决策树,Nyanyan/Egaroucid,C++,0,1.0,1,0
+决策树,QuantumNous/new-api,Go,1,1.0,1,1
+决策树,SerenityOS/serenity,C++,0,1.0,1,0
+决策树,SudoKillMe/vscode-extensions-open-in-browser,JavaScript,0,0.0,0,1
+决策树,SunshineStream/Sunshine,C++,1,0.0,0,0
+决策树,TeamNewPipe/NewPipe,Java,1,1.0,1,1
+决策树,TelegramMessenger/Telegram-Android,Java,0,0.0,0,1
+决策树,The-Vibe-Company/quivr,Go,0,1.0,1,0
+决策树,TheLastBen/fast-stable-diffusion,Python,0,1.0,1,0
+决策树,WeiGiegie/666,JavaScript,0,0.0,0,1
+决策树,WeiJiuQi/SuCo,C++,0,0.0,0,1
+决策树,WerWolv/ImHex,C++,1,0.0,0,0
+决策树,al1brn/geonodes,Python,0,0.0,0,1
+决策树,amd/gaia,Python,0,0.0,0,1
+决策树,ant-design/ant-design,TypeScript,1,0.0,0,0
+决策树,apache/paimon,Java,0,0.0,0,1
+决策树,apache/rocketmq-dashboard,Java,0,0.0,0,1
+决策树,apolloconfig/apollo,Java,0,1.0,1,0
+决策树,aristocratos/btop,C++,0,1.0,1,0
+决策树,astral-sh/ruff,Rust,1,1.0,1,1
+决策树,astrapi69/mystic-crypt,Java,0,0.0,0,1
+决策树,avikds/Kaggle-Notebooks-Avik,Jupyter Notebook,0,0.0,0,1
+决策树,barry-ran/QtScrcpy,C++,0,0.0,0,1
+决策树,bevyengine/bevy,Rust,1,1.0,1,1
+决策树,bitcoin/bitcoin,C++,1,1.0,1,1
+决策树,cerulion-inc/cerulion,Rust,0,1.0,1,0
+决策树,codenameone/CodenameOne,Java,0,1.0,1,0
+决策树,commandoperator/cmdop-djangocfg,TypeScript,0,0.0,0,1
+决策树,dTrippers/mollulog,TypeScript,0,0.0,0,1
+决策树,dani-garcia/vaultwarden,Rust,1,1.0,1,1
+决策树,deepseek-ai/DeepSeek-V3,Python,1,0.0,0,0
+决策树,diefenbach/django-lfs,Python,0,1.0,1,0
+决策树,dnote/dnote,Go,0,0.0,0,1
+决策树,donnemartin/system-design-primer,Python,1,1.0,1,1
+决策树,duckdb/duckdb,C++,1,1.0,1,1
+决策树,enonic/xp,Java,0,1.0,1,0
+决策树,etcd-io/etcd,Go,1,1.0,1,1
+决策树,expressjs/express,JavaScript,1,1.0,1,1
+决策树,fastapi/fastapi,Python,1,1.0,1,1
+决策树,fchollet/deep-learning-with-python-notebooks,Jupyter Notebook,1,0.0,0,0
+决策树,firecrawl/firecrawl,TypeScript,1,1.0,1,1
+决策树,garrydu/Minijmp,Python,0,0.0,0,1
+决策树,gitroomhq/postiz-app,TypeScript,0,1.0,1,0
+决策树,golang/go,Go,1,1.0,1,1
+决策树,google-gemini/gemini-cli,TypeScript,1,0.0,0,0
+决策树,google/googletest,C++,1,0.0,0,0
+决策树,goptics/sqliteq,Go,0,0.0,0,1
+决策树,goptics/varmq,Go,0,1.0,1,0
+决策树,h5bp/html5-boilerplate,JavaScript,0,0.0,0,1
+决策树,harry0703/MoneyPrinterTurbo,Python,1,1.0,1,1
+决策树,harttle/liquidjs,TypeScript,0,0.0,0,1
+决策树,huihut/interview,C++,0,0.0,0,1
+决策树,hunghg255/hunghg255,JavaScript,0,1.0,1,0
+决策树,kestra-io/kestra,Java,0,1.0,1,0
+决策树,lfnovo/open-notebook,TypeScript,0,0.0,0,1
+决策树,macro-inc/macro,Rust,0,0.0,0,1
+决策树,macrozheng/mall,Java,1,0.0,0,0
+决策树,mermaid-js/mermaid,TypeScript,1,0.0,0,0
+决策树,meta/rocksdb,C++,0,1.0,1,0
+决策树,mui/material-ui,JavaScript,1,1.0,1,1
+决策树,netdata/netdata,Go,1,0.0,0,0
+决策树,nodejs/node,JavaScript,1,1.0,1,1
+决策树,objectionary/hone-maven-plugin,Java,0,0.0,0,1
+决策树,oceanbase/powercontext,Python,0,0.0,0,1
+决策树,openai/openai-python,Python,0,0.0,0,1
+决策树,opendatalab/MinerU,Python,0,1.0,1,0
+决策树,opengovsg/FormSG,TypeScript,0,1.0,1,0
+决策树,openvinotoolkit/openvino,C++,0,0.0,0,1
+决策树,patternfly-java/patternfly-java,Java,0,1.0,1,0
+决策树,rolling-panda-san/notebooks,Jupyter Notebook,0,0.0,0,1
+决策树,rust-lang/rust,Rust,1,1.0,1,1
+决策树,schollz/croc,Go,0,0.0,0,1
+决策树,sharkdp/bat,Rust,1,0.0,0,0
+决策树,sherlock-project/sherlock,Python,1,1.0,1,1
+决策树,sixban6/singctl,Go,0,0.0,0,1
+决策树,skylot/jadx,Java,1,1.0,1,1
+决策树,spring-projects/spring-boot,Java,1,1.0,1,1
+决策树,storytold/artcraft,Rust,0,1.0,1,0
+决策树,vitejs/vite,TypeScript,0,1.0,1,0
+决策树,zhangjszs/HUAT-kerwin-labwork,Java,0,0.0,0,1
+决策树,zimingttkx/AI-Practices,Jupyter Notebook,0,1.0,1,0
+随机森林,18xx-maker/18xx-maker,JavaScript,0,0.46,0,1
+随机森林,1Panel-dev/CordysCRM,Java,0,0.33,0,1
+随机森林,2AMLogic/loom,Rust,0,0.34,0,1
+随机森林,33cn/plugin,Go,0,0.41,0,1
+随机森林,AlistGo/alist,Go,1,0.25,0,0
+随机森林,Anil-matcha/suparagent,Python,0,0.18,0,1
+随机森林,AnswerDotAI/nbdev,Jupyter Notebook,0,0.4,0,1
+随机森林,Chalarangelo/30-seconds-of-code,JavaScript,1,0.4,0,0
+随机森林,Chlna6666/Better-Minecraft-Bedrock-Launcher,Rust,0,0.32,0,1
+随机森林,CyC2018/CS-Notes,JavaScript,1,0.45,0,0
+随机森林,MisterBooo/LeetCodeAnimation,Java,1,0.36,0,0
+随机森林,MojiWasp/WordgenMoji,Python,0,0.13,0,1
+随机森林,Momo707577045/Momo707577045,JavaScript,0,0.0,0,1
+随机森林,NirDiamant/RAG_Techniques,Jupyter Notebook,1,0.11,0,0
+随机森林,Nyanyan/Egaroucid,C++,0,0.3,0,1
+随机森林,QuantumNous/new-api,Go,1,0.45,0,0
+随机森林,SerenityOS/serenity,C++,0,0.57,1,0
+随机森林,SudoKillMe/vscode-extensions-open-in-browser,JavaScript,0,0.17,0,1
+随机森林,SunshineStream/Sunshine,C++,1,0.38,0,0
+随机森林,TeamNewPipe/NewPipe,Java,1,0.59,1,1
+随机森林,TelegramMessenger/Telegram-Android,Java,0,0.59,1,0
+随机森林,The-Vibe-Company/quivr,Go,0,0.37,0,1
+随机森林,TheLastBen/fast-stable-diffusion,Python,0,0.44,0,1
+随机森林,WeiGiegie/666,JavaScript,0,0.03,0,1
+随机森林,WeiJiuQi/SuCo,C++,0,0.12,0,1
+随机森林,WerWolv/ImHex,C++,1,0.31,0,0
+随机森林,al1brn/geonodes,Python,0,0.09,0,1
+随机森林,amd/gaia,Python,0,0.59,1,0
+随机森林,ant-design/ant-design,TypeScript,1,0.54,1,1
+随机森林,apache/paimon,Java,0,0.44,0,1
+随机森林,apache/rocketmq-dashboard,Java,0,0.15,0,1
+随机森林,apolloconfig/apollo,Java,0,0.36,0,1
+随机森林,aristocratos/btop,C++,0,0.3,0,1
+随机森林,astral-sh/ruff,Rust,1,0.73,1,1
+随机森林,astrapi69/mystic-crypt,Java,0,0.48,0,1
+随机森林,avikds/Kaggle-Notebooks-Avik,Jupyter Notebook,0,0.16,0,1
+随机森林,barry-ran/QtScrcpy,C++,0,0.43,0,1
+随机森林,bevyengine/bevy,Rust,1,0.65,1,1
+随机森林,bitcoin/bitcoin,C++,1,0.71,1,1
+随机森林,cerulion-inc/cerulion,Rust,0,0.37,0,1
+随机森林,codenameone/CodenameOne,Java,0,0.47,0,1
+随机森林,commandoperator/cmdop-djangocfg,TypeScript,0,0.28,0,1
+随机森林,dTrippers/mollulog,TypeScript,0,0.24,0,1
+随机森林,dani-garcia/vaultwarden,Rust,1,0.47,0,0
+随机森林,deepseek-ai/DeepSeek-V3,Python,1,0.14,0,0
+随机森林,diefenbach/django-lfs,Python,0,0.43,0,1
+随机森林,dnote/dnote,Go,0,0.54,1,0
+随机森林,donnemartin/system-design-primer,Python,1,0.4,0,0
+随机森林,duckdb/duckdb,C++,1,0.6,1,1
+随机森林,enonic/xp,Java,0,0.76,1,0
+随机森林,etcd-io/etcd,Go,1,0.84,1,1
+随机森林,expressjs/express,JavaScript,1,0.64,1,1
+随机森林,fastapi/fastapi,Python,1,0.61,1,1
+随机森林,fchollet/deep-learning-with-python-notebooks,Jupyter Notebook,1,0.22,0,0
+随机森林,firecrawl/firecrawl,TypeScript,1,0.41,0,0
+随机森林,garrydu/Minijmp,Python,0,0.03,0,1
+随机森林,gitroomhq/postiz-app,TypeScript,0,0.42,0,1
+随机森林,golang/go,Go,1,0.82,1,1
+随机森林,google-gemini/gemini-cli,TypeScript,1,0.45,0,0
+随机森林,google/googletest,C++,1,0.43,0,0
+随机森林,goptics/sqliteq,Go,0,0.1,0,1
+随机森林,goptics/varmq,Go,0,0.41,0,1
+随机森林,h5bp/html5-boilerplate,JavaScript,0,0.64,1,0
+随机森林,harry0703/MoneyPrinterTurbo,Python,1,0.26,0,0
+随机森林,harttle/liquidjs,TypeScript,0,0.5,1,0
+随机森林,huihut/interview,C++,0,0.31,0,1
+随机森林,hunghg255/hunghg255,JavaScript,0,0.24,0,1
+随机森林,kestra-io/kestra,Java,0,0.42,0,1
+随机森林,lfnovo/open-notebook,TypeScript,0,0.14,0,1
+随机森林,macro-inc/macro,Rust,0,0.5,1,0
+随机森林,macrozheng/mall,Java,1,0.31,0,0
+随机森林,mermaid-js/mermaid,TypeScript,1,0.42,0,0
+随机森林,meta/rocksdb,C++,0,0.48,0,1
+随机森林,mui/material-ui,JavaScript,1,0.61,1,1
+随机森林,netdata/netdata,Go,1,0.55,1,1
+随机森林,nodejs/node,JavaScript,1,0.8,1,1
+随机森林,objectionary/hone-maven-plugin,Java,0,0.16,0,1
+随机森林,oceanbase/powercontext,Python,0,0.52,1,0
+随机森林,openai/openai-python,Python,0,0.37,0,1
+随机森林,opendatalab/MinerU,Python,0,0.27,0,1
+随机森林,opengovsg/FormSG,TypeScript,0,0.46,0,1
+随机森林,openvinotoolkit/openvino,C++,0,0.3,0,1
+随机森林,patternfly-java/patternfly-java,Java,0,0.51,1,0
+随机森林,rolling-panda-san/notebooks,Jupyter Notebook,0,0.36,0,1
+随机森林,rust-lang/rust,Rust,1,0.89,1,1
+随机森林,schollz/croc,Go,0,0.19,0,1
+随机森林,sharkdp/bat,Rust,1,0.38,0,0
+随机森林,sherlock-project/sherlock,Python,1,0.43,0,0
+随机森林,sixban6/singctl,Go,0,0.03,0,1
+随机森林,skylot/jadx,Java,1,0.59,1,1
+随机森林,spring-projects/spring-boot,Java,1,0.66,1,1
+随机森林,storytold/artcraft,Rust,0,0.49,0,1
+随机森林,vitejs/vite,TypeScript,0,0.61,1,0
+随机森林,zhangjszs/HUAT-kerwin-labwork,Java,0,0.07,0,1
+随机森林,zimingttkx/AI-Practices,Jupyter Notebook,0,0.26,0,1
+梯度提升树,18xx-maker/18xx-maker,JavaScript,0,0.2722,0,1
+梯度提升树,1Panel-dev/CordysCRM,Java,0,0.1176,0,1
+梯度提升树,2AMLogic/loom,Rust,0,0.2757,0,1
+梯度提升树,33cn/plugin,Go,0,0.3722,0,1
+梯度提升树,AlistGo/alist,Go,1,0.3052,0,0
+梯度提升树,Anil-matcha/suparagent,Python,0,0.1963,0,1
+梯度提升树,AnswerDotAI/nbdev,Jupyter Notebook,0,0.2094,0,1
+梯度提升树,Chalarangelo/30-seconds-of-code,JavaScript,1,0.4033,0,0
+梯度提升树,Chlna6666/Better-Minecraft-Bedrock-Launcher,Rust,0,0.1781,0,1
+梯度提升树,CyC2018/CS-Notes,JavaScript,1,0.5717,1,1
+梯度提升树,MisterBooo/LeetCodeAnimation,Java,1,0.3552,0,0
+梯度提升树,MojiWasp/WordgenMoji,Python,0,0.0345,0,1
+梯度提升树,Momo707577045/Momo707577045,JavaScript,0,0.0253,0,1
+梯度提升树,NirDiamant/RAG_Techniques,Jupyter Notebook,1,0.0906,0,0
+梯度提升树,Nyanyan/Egaroucid,C++,0,0.2199,0,1
+梯度提升树,QuantumNous/new-api,Go,1,0.2448,0,0
+梯度提升树,SerenityOS/serenity,C++,0,0.6093,1,0
+梯度提升树,SudoKillMe/vscode-extensions-open-in-browser,JavaScript,0,0.0704,0,1
+梯度提升树,SunshineStream/Sunshine,C++,1,0.1695,0,0
+梯度提升树,TeamNewPipe/NewPipe,Java,1,0.579,1,1
+梯度提升树,TelegramMessenger/Telegram-Android,Java,0,0.5042,1,0
+梯度提升树,The-Vibe-Company/quivr,Go,0,0.5669,1,0
+梯度提升树,TheLastBen/fast-stable-diffusion,Python,0,0.4982,0,1
+梯度提升树,WeiGiegie/666,JavaScript,0,0.0334,0,1
+梯度提升树,WeiJiuQi/SuCo,C++,0,0.0401,0,1
+梯度提升树,WerWolv/ImHex,C++,1,0.1533,0,0
+梯度提升树,al1brn/geonodes,Python,0,0.1061,0,1
+梯度提升树,amd/gaia,Python,0,0.5238,1,0
+梯度提升树,ant-design/ant-design,TypeScript,1,0.3447,0,0
+梯度提升树,apache/paimon,Java,0,0.3779,0,1
+梯度提升树,apache/rocketmq-dashboard,Java,0,0.0593,0,1
+梯度提升树,apolloconfig/apollo,Java,0,0.2205,0,1
+梯度提升树,aristocratos/btop,C++,0,0.1634,0,1
+梯度提升树,astral-sh/ruff,Rust,1,0.7995,1,1
+梯度提升树,astrapi69/mystic-crypt,Java,0,0.434,0,1
+梯度提升树,avikds/Kaggle-Notebooks-Avik,Jupyter Notebook,0,0.1539,0,1
+梯度提升树,barry-ran/QtScrcpy,C++,0,0.3399,0,1
+梯度提升树,bevyengine/bevy,Rust,1,0.754,1,1
+梯度提升树,bitcoin/bitcoin,C++,1,0.8599,1,1
+梯度提升树,cerulion-inc/cerulion,Rust,0,0.5681,1,0
+梯度提升树,codenameone/CodenameOne,Java,0,0.4081,0,1
+梯度提升树,commandoperator/cmdop-djangocfg,TypeScript,0,0.3859,0,1
+梯度提升树,dTrippers/mollulog,TypeScript,0,0.1938,0,1
+梯度提升树,dani-garcia/vaultwarden,Rust,1,0.4689,0,0
+梯度提升树,deepseek-ai/DeepSeek-V3,Python,1,0.0235,0,0
+梯度提升树,diefenbach/django-lfs,Python,0,0.671,1,0
+梯度提升树,dnote/dnote,Go,0,0.4583,0,1
+梯度提升树,donnemartin/system-design-primer,Python,1,0.4635,0,0
+梯度提升树,duckdb/duckdb,C++,1,0.7414,1,1
+梯度提升树,enonic/xp,Java,0,0.7208,1,0
+梯度提升树,etcd-io/etcd,Go,1,0.8241,1,1
+梯度提升树,expressjs/express,JavaScript,1,0.2807,0,0
+梯度提升树,fastapi/fastapi,Python,1,0.2609,0,0
+梯度提升树,fchollet/deep-learning-with-python-notebooks,Jupyter Notebook,1,0.1684,0,0
+梯度提升树,firecrawl/firecrawl,TypeScript,1,0.4461,0,0
+梯度提升树,garrydu/Minijmp,Python,0,0.0439,0,1
+梯度提升树,gitroomhq/postiz-app,TypeScript,0,0.4842,0,1
+梯度提升树,golang/go,Go,1,0.9318,1,1
+梯度提升树,google-gemini/gemini-cli,TypeScript,1,0.3744,0,0
+梯度提升树,google/googletest,C++,1,0.4129,0,0
+梯度提升树,goptics/sqliteq,Go,0,0.0425,0,1
+梯度提升树,goptics/varmq,Go,0,0.2632,0,1
+梯度提升树,h5bp/html5-boilerplate,JavaScript,0,0.8251,1,0
+梯度提升树,harry0703/MoneyPrinterTurbo,Python,1,0.2762,0,0
+梯度提升树,harttle/liquidjs,TypeScript,0,0.4797,0,1
+梯度提升树,huihut/interview,C++,0,0.1207,0,1
+梯度提升树,hunghg255/hunghg255,JavaScript,0,0.3174,0,1
+梯度提升树,kestra-io/kestra,Java,0,0.326,0,1
+梯度提升树,lfnovo/open-notebook,TypeScript,0,0.0267,0,1
+梯度提升树,macro-inc/macro,Rust,0,0.2667,0,1
+梯度提升树,macrozheng/mall,Java,1,0.2597,0,0
+梯度提升树,mermaid-js/mermaid,TypeScript,1,0.5637,1,1
+梯度提升树,meta/rocksdb,C++,0,0.6757,1,0
+梯度提升树,mui/material-ui,JavaScript,1,0.8784,1,1
+梯度提升树,netdata/netdata,Go,1,0.396,0,0
+梯度提升树,nodejs/node,JavaScript,1,0.7191,1,1
+梯度提升树,objectionary/hone-maven-plugin,Java,0,0.0661,0,1
+梯度提升树,oceanbase/powercontext,Python,0,0.3337,0,1
+梯度提升树,openai/openai-python,Python,0,0.4335,0,1
+梯度提升树,opendatalab/MinerU,Python,0,0.3001,0,1
+梯度提升树,opengovsg/FormSG,TypeScript,0,0.6794,1,0
+梯度提升树,openvinotoolkit/openvino,C++,0,0.4824,0,1
+梯度提升树,patternfly-java/patternfly-java,Java,0,0.2778,0,1
+梯度提升树,rolling-panda-san/notebooks,Jupyter Notebook,0,0.3148,0,1
+梯度提升树,rust-lang/rust,Rust,1,0.9225,1,1
+梯度提升树,schollz/croc,Go,0,0.2642,0,1
+梯度提升树,sharkdp/bat,Rust,1,0.3838,0,0
+梯度提升树,sherlock-project/sherlock,Python,1,0.3783,0,0
+梯度提升树,sixban6/singctl,Go,0,0.0263,0,1
+梯度提升树,skylot/jadx,Java,1,0.5785,1,1
+梯度提升树,spring-projects/spring-boot,Java,1,0.625,1,1
+梯度提升树,storytold/artcraft,Rust,0,0.4128,0,1
+梯度提升树,vitejs/vite,TypeScript,0,0.6631,1,0
+梯度提升树,zhangjszs/HUAT-kerwin-labwork,Java,0,0.2475,0,1
+梯度提升树,zimingttkx/AI-Practices,Jupyter Notebook,0,0.2266,0,1
+支持向量机,18xx-maker/18xx-maker,JavaScript,0,-0.6079,0,1
+支持向量机,1Panel-dev/CordysCRM,Java,0,-1.1249,0,1
+支持向量机,2AMLogic/loom,Rust,0,-0.4744,0,1
+支持向量机,33cn/plugin,Go,0,-0.3916,0,1
+支持向量机,AlistGo/alist,Go,1,-0.7374,0,0
+支持向量机,Anil-matcha/suparagent,Python,0,-1.0957,0,1
+支持向量机,AnswerDotAI/nbdev,Jupyter Notebook,0,-0.5633,0,1
+支持向量机,Chalarangelo/30-seconds-of-code,JavaScript,1,-0.3413,0,0
+支持向量机,Chlna6666/Better-Minecraft-Bedrock-Launcher,Rust,0,-1.0851,0,1
+支持向量机,CyC2018/CS-Notes,JavaScript,1,-0.4231,0,0
+支持向量机,MisterBooo/LeetCodeAnimation,Java,1,-1.0274,0,0
+支持向量机,MojiWasp/WordgenMoji,Python,0,-1.4161,0,1
+支持向量机,Momo707577045/Momo707577045,JavaScript,0,-1.3387,0,1
+支持向量机,NirDiamant/RAG_Techniques,Jupyter Notebook,1,-1.345,0,0
+支持向量机,Nyanyan/Egaroucid,C++,0,-0.7147,0,1
+支持向量机,QuantumNous/new-api,Go,1,-0.3683,0,0
+支持向量机,SerenityOS/serenity,C++,0,0.1259,0,1
+支持向量机,SudoKillMe/vscode-extensions-open-in-browser,JavaScript,0,-1.3731,0,1
+支持向量机,SunshineStream/Sunshine,C++,1,-0.4635,0,0
+支持向量机,TeamNewPipe/NewPipe,Java,1,0.0524,0,0
+支持向量机,TelegramMessenger/Telegram-Android,Java,0,0.4265,0,1
+支持向量机,The-Vibe-Company/quivr,Go,0,-0.5852,0,1
+支持向量机,TheLastBen/fast-stable-diffusion,Python,0,-0.2678,0,1
+支持向量机,WeiGiegie/666,JavaScript,0,-1.6811,0,1
+支持向量机,WeiJiuQi/SuCo,C++,0,-0.9383,0,1
+支持向量机,WerWolv/ImHex,C++,1,-1.2749,0,0
+支持向量机,al1brn/geonodes,Python,0,-1.1748,0,1
+支持向量机,amd/gaia,Python,0,0.0466,0,1
+支持向量机,ant-design/ant-design,TypeScript,1,-0.7602,0,0
+支持向量机,apache/paimon,Java,0,-0.7716,0,1
+支持向量机,apache/rocketmq-dashboard,Java,0,-1.2045,0,1
+支持向量机,apolloconfig/apollo,Java,0,-0.3555,0,1
+支持向量机,aristocratos/btop,C++,0,-0.8185,0,1
+支持向量机,astral-sh/ruff,Rust,1,1.0732,1,1
+支持向量机,astrapi69/mystic-crypt,Java,0,-0.6545,0,1
+支持向量机,avikds/Kaggle-Notebooks-Avik,Jupyter Notebook,0,-1.2451,0,1
+支持向量机,barry-ran/QtScrcpy,C++,0,-0.6166,0,1
+支持向量机,bevyengine/bevy,Rust,1,0.5458,1,1
+支持向量机,bitcoin/bitcoin,C++,1,1.1331,1,1
+支持向量机,cerulion-inc/cerulion,Rust,0,-0.5807,0,1
+支持向量机,codenameone/CodenameOne,Java,0,-0.716,0,1
+支持向量机,commandoperator/cmdop-djangocfg,TypeScript,0,-0.5619,0,1
+支持向量机,dTrippers/mollulog,TypeScript,0,-0.7986,0,1
+支持向量机,dani-garcia/vaultwarden,Rust,1,0.6913,1,1
+支持向量机,deepseek-ai/DeepSeek-V3,Python,1,-1.3021,0,0
+支持向量机,diefenbach/django-lfs,Python,0,0.1702,0,1
+支持向量机,dnote/dnote,Go,0,0.5746,1,0
+支持向量机,donnemartin/system-design-primer,Python,1,-0.1461,0,0
+支持向量机,duckdb/duckdb,C++,1,0.9457,1,1
+支持向量机,enonic/xp,Java,0,0.5686,1,0
+支持向量机,etcd-io/etcd,Go,1,1.9081,1,1
+支持向量机,expressjs/express,JavaScript,1,0.3957,0,0
+支持向量机,fastapi/fastapi,Python,1,0.6324,1,1
+支持向量机,fchollet/deep-learning-with-python-notebooks,Jupyter Notebook,1,-0.9309,0,0
+支持向量机,firecrawl/firecrawl,TypeScript,1,-0.1942,0,0
+支持向量机,garrydu/Minijmp,Python,0,-1.393,0,1
+支持向量机,gitroomhq/postiz-app,TypeScript,0,-0.641,0,1
+支持向量机,golang/go,Go,1,1.3941,1,1
+支持向量机,google-gemini/gemini-cli,TypeScript,1,-0.2744,0,0
+支持向量机,google/googletest,C++,1,-0.2621,0,0
+支持向量机,goptics/sqliteq,Go,0,-1.5329,0,1
+支持向量机,goptics/varmq,Go,0,-0.6796,0,1
+支持向量机,h5bp/html5-boilerplate,JavaScript,0,0.6735,1,0
+支持向量机,harry0703/MoneyPrinterTurbo,Python,1,-0.746,0,0
+支持向量机,harttle/liquidjs,TypeScript,0,0.0476,0,1
+支持向量机,huihut/interview,C++,0,-0.9495,0,1
+支持向量机,hunghg255/hunghg255,JavaScript,0,-0.9597,0,1
+支持向量机,kestra-io/kestra,Java,0,-0.9149,0,1
+支持向量机,lfnovo/open-notebook,TypeScript,0,-0.8445,0,1
+支持向量机,macro-inc/macro,Rust,0,-0.3144,0,1
+支持向量机,macrozheng/mall,Java,1,-1.0461,0,0
+支持向量机,mermaid-js/mermaid,TypeScript,1,0.4757,0,0
+支持向量机,meta/rocksdb,C++,0,0.3908,0,1
+支持向量机,mui/material-ui,JavaScript,1,0.9994,1,1
+支持向量机,netdata/netdata,Go,1,-0.1107,0,0
+支持向量机,nodejs/node,JavaScript,1,0.6743,1,1
+支持向量机,objectionary/hone-maven-plugin,Java,0,-1.5689,0,1
+支持向量机,oceanbase/powercontext,Python,0,-0.2105,0,1
+支持向量机,openai/openai-python,Python,0,-0.0593,0,1
+支持向量机,opendatalab/MinerU,Python,0,-0.6546,0,1
+支持向量机,opengovsg/FormSG,TypeScript,0,0.3491,0,1
+支持向量机,openvinotoolkit/openvino,C++,0,-0.0835,0,1
+支持向量机,patternfly-java/patternfly-java,Java,0,-0.2785,0,1
+支持向量机,rolling-panda-san/notebooks,Jupyter Notebook,0,-0.4432,0,1
+支持向量机,rust-lang/rust,Rust,1,1.9054,1,1
+支持向量机,schollz/croc,Go,0,-0.4345,0,1
+支持向量机,sharkdp/bat,Rust,1,-0.2898,0,0
+支持向量机,sherlock-project/sherlock,Python,1,-0.4721,0,0
+支持向量机,sixban6/singctl,Go,0,-1.7405,0,1
+支持向量机,skylot/jadx,Java,1,0.0861,0,0
+支持向量机,spring-projects/spring-boot,Java,1,-0.124,0,0
+支持向量机,storytold/artcraft,Rust,0,0.2903,0,1
+支持向量机,vitejs/vite,TypeScript,0,0.5031,1,0
+支持向量机,zhangjszs/HUAT-kerwin-labwork,Java,0,-1.8619,0,1
+支持向量机,zimingttkx/AI-Practices,Jupyter Notebook,0,-1.0241,0,1
+高斯朴素贝叶斯,18xx-maker/18xx-maker,JavaScript,0,0.9999,1,0
+高斯朴素贝叶斯,1Panel-dev/CordysCRM,Java,0,0.9997,1,0
+高斯朴素贝叶斯,2AMLogic/loom,Rust,0,1.0,1,0
+高斯朴素贝叶斯,33cn/plugin,Go,0,0.999,1,0
+高斯朴素贝叶斯,AlistGo/alist,Go,1,0.9999,1,1
+高斯朴素贝叶斯,Anil-matcha/suparagent,Python,0,0.9861,1,0
+高斯朴素贝叶斯,AnswerDotAI/nbdev,Jupyter Notebook,0,0.9967,1,0
+高斯朴素贝叶斯,Chalarangelo/30-seconds-of-code,JavaScript,1,0.9997,1,1
+高斯朴素贝叶斯,Chlna6666/Better-Minecraft-Bedrock-Launcher,Rust,0,0.0,0,1
+高斯朴素贝叶斯,CyC2018/CS-Notes,JavaScript,1,0.999,1,1
+高斯朴素贝叶斯,MisterBooo/LeetCodeAnimation,Java,1,0.9967,1,1
+高斯朴素贝叶斯,MojiWasp/WordgenMoji,Python,0,0.9794,1,0
+高斯朴素贝叶斯,Momo707577045/Momo707577045,JavaScript,0,0.9885,1,0
+高斯朴素贝叶斯,NirDiamant/RAG_Techniques,Jupyter Notebook,1,0.9242,1,1
+高斯朴素贝叶斯,Nyanyan/Egaroucid,C++,0,0.9988,1,0
+高斯朴素贝叶斯,QuantumNous/new-api,Go,1,1.0,1,1
+高斯朴素贝叶斯,SerenityOS/serenity,C++,0,0.9999,1,0
+高斯朴素贝叶斯,SudoKillMe/vscode-extensions-open-in-browser,JavaScript,0,0.0,0,1
+高斯朴素贝叶斯,SunshineStream/Sunshine,C++,1,0.9999,1,1
+高斯朴素贝叶斯,TeamNewPipe/NewPipe,Java,1,0.9998,1,1
+高斯朴素贝叶斯,TelegramMessenger/Telegram-Android,Java,0,0.9999,1,0
+高斯朴素贝叶斯,The-Vibe-Company/quivr,Go,0,0.9999,1,0
+高斯朴素贝叶斯,TheLastBen/fast-stable-diffusion,Python,0,0.9981,1,0
+高斯朴素贝叶斯,WeiGiegie/666,JavaScript,0,0.0,0,1
+高斯朴素贝叶斯,WeiJiuQi/SuCo,C++,0,0.7275,1,0
+高斯朴素贝叶斯,WerWolv/ImHex,C++,1,0.9985,1,1
+高斯朴素贝叶斯,al1brn/geonodes,Python,0,0.9965,1,0
+高斯朴素贝叶斯,amd/gaia,Python,0,0.9999,1,0
+高斯朴素贝叶斯,ant-design/ant-design,TypeScript,1,0.0,0,0
+高斯朴素贝叶斯,apache/paimon,Java,0,0.9998,1,0
+高斯朴素贝叶斯,apache/rocketmq-dashboard,Java,0,0.9962,1,0
+高斯朴素贝叶斯,apolloconfig/apollo,Java,0,0.9999,1,0
+高斯朴素贝叶斯,aristocratos/btop,C++,0,0.9982,1,0
+高斯朴素贝叶斯,astral-sh/ruff,Rust,1,1.0,1,1
+高斯朴素贝叶斯,astrapi69/mystic-crypt,Java,0,0.9982,1,0
+高斯朴素贝叶斯,avikds/Kaggle-Notebooks-Avik,Jupyter Notebook,0,0.9199,1,0
+高斯朴素贝叶斯,barry-ran/QtScrcpy,C++,0,0.9992,1,0
+高斯朴素贝叶斯,bevyengine/bevy,Rust,1,1.0,1,1
+高斯朴素贝叶斯,bitcoin/bitcoin,C++,1,1.0,1,1
+高斯朴素贝叶斯,cerulion-inc/cerulion,Rust,0,1.0,1,0
+高斯朴素贝叶斯,codenameone/CodenameOne,Java,0,0.9998,1,0
+高斯朴素贝叶斯,commandoperator/cmdop-djangocfg,TypeScript,0,0.9997,1,0
+高斯朴素贝叶斯,dTrippers/mollulog,TypeScript,0,0.9999,1,0
+高斯朴素贝叶斯,dani-garcia/vaultwarden,Rust,1,1.0,1,1
+高斯朴素贝叶斯,deepseek-ai/DeepSeek-V3,Python,1,0.0,0,0
+高斯朴素贝叶斯,diefenbach/django-lfs,Python,0,0.9998,1,0
+高斯朴素贝叶斯,dnote/dnote,Go,0,1.0,1,0
+高斯朴素贝叶斯,donnemartin/system-design-primer,Python,1,0.9975,1,1
+高斯朴素贝叶斯,duckdb/duckdb,C++,1,1.0,1,1
+高斯朴素贝叶斯,enonic/xp,Java,0,1.0,1,0
+高斯朴素贝叶斯,etcd-io/etcd,Go,1,1.0,1,1
+高斯朴素贝叶斯,expressjs/express,JavaScript,1,0.9772,1,1
+高斯朴素贝叶斯,fastapi/fastapi,Python,1,1.0,1,1
+高斯朴素贝叶斯,fchollet/deep-learning-with-python-notebooks,Jupyter Notebook,1,0.9485,1,1
+高斯朴素贝叶斯,firecrawl/firecrawl,TypeScript,1,1.0,1,1
+高斯朴素贝叶斯,garrydu/Minijmp,Python,0,0.9933,1,0
+高斯朴素贝叶斯,gitroomhq/postiz-app,TypeScript,0,0.9999,1,0
+高斯朴素贝叶斯,golang/go,Go,1,1.0,1,1
+高斯朴素贝叶斯,google-gemini/gemini-cli,TypeScript,1,1.0,1,1
+高斯朴素贝叶斯,google/googletest,C++,1,0.9999,1,1
+高斯朴素贝叶斯,goptics/sqliteq,Go,0,0.9985,1,0
+高斯朴素贝叶斯,goptics/varmq,Go,0,1.0,1,0
+高斯朴素贝叶斯,h5bp/html5-boilerplate,JavaScript,0,1.0,1,0
+高斯朴素贝叶斯,harry0703/MoneyPrinterTurbo,Python,1,0.9986,1,1
+高斯朴素贝叶斯,harttle/liquidjs,TypeScript,0,1.0,1,0
+高斯朴素贝叶斯,huihut/interview,C++,0,0.682,1,0
+高斯朴素贝叶斯,hunghg255/hunghg255,JavaScript,0,1.0,1,0
+高斯朴素贝叶斯,kestra-io/kestra,Java,0,0.9992,1,0
+高斯朴素贝叶斯,lfnovo/open-notebook,TypeScript,0,0.0,0,1
+高斯朴素贝叶斯,macro-inc/macro,Rust,0,1.0,1,0
+高斯朴素贝叶斯,macrozheng/mall,Java,1,0.9966,1,1
+高斯朴素贝叶斯,mermaid-js/mermaid,TypeScript,1,1.0,1,1
+高斯朴素贝叶斯,meta/rocksdb,C++,0,1.0,1,0
+高斯朴素贝叶斯,mui/material-ui,JavaScript,1,1.0,1,1
+高斯朴素贝叶斯,netdata/netdata,Go,1,1.0,1,1
+高斯朴素贝叶斯,nodejs/node,JavaScript,1,1.0,1,1
+高斯朴素贝叶斯,objectionary/hone-maven-plugin,Java,0,0.9994,1,0
+高斯朴素贝叶斯,oceanbase/powercontext,Python,0,0.9999,1,0
+高斯朴素贝叶斯,openai/openai-python,Python,0,0.9999,1,0
+高斯朴素贝叶斯,opendatalab/MinerU,Python,0,0.9998,1,0
+高斯朴素贝叶斯,opengovsg/FormSG,TypeScript,0,1.0,1,0
+高斯朴素贝叶斯,openvinotoolkit/openvino,C++,0,1.0,1,0
+高斯朴素贝叶斯,patternfly-java/patternfly-java,Java,0,0.9998,1,0
+高斯朴素贝叶斯,rolling-panda-san/notebooks,Jupyter Notebook,0,0.9922,1,0
+高斯朴素贝叶斯,rust-lang/rust,Rust,1,1.0,1,1
+高斯朴素贝叶斯,schollz/croc,Go,0,0.9997,1,0
+高斯朴素贝叶斯,sharkdp/bat,Rust,1,1.0,1,1
+高斯朴素贝叶斯,sherlock-project/sherlock,Python,1,0.0055,0,0
+高斯朴素贝叶斯,sixban6/singctl,Go,0,0.0,0,1
+高斯朴素贝叶斯,skylot/jadx,Java,1,0.9996,1,1
+高斯朴素贝叶斯,spring-projects/spring-boot,Java,1,0.0072,0,0
+高斯朴素贝叶斯,storytold/artcraft,Rust,0,1.0,1,0
+高斯朴素贝叶斯,vitejs/vite,TypeScript,0,1.0,1,0
+高斯朴素贝叶斯,zhangjszs/HUAT-kerwin-labwork,Java,0,0.994,1,0
+高斯朴素贝叶斯,zimingttkx/AI-Practices,Jupyter Notebook,0,0.9735,1,0

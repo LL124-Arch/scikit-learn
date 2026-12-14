@@ -1,0 +1,8 @@
+仓库,真实标签,B0 调参后基线,I1 类别权重,I2 调整判定阈值,I3 精简字段+类别权重
+NirDiamant/RAG_Techniques,1,0.126,0.12,0.126,0.124
+deepseek-ai/DeepSeek-V3,1,0.136,0.128,0.136,0.14
+enonic/xp,0,0.738,0.66,0.738,0.612
+fchollet/deep-learning-with-python-notebooks,1,0.188,0.18,0.188,0.24
+h5bp/html5-boilerplate,0,0.578,0.596,0.578,0.562
+harry0703/MoneyPrinterTurbo,1,0.26,0.282,0.26,0.28
+vitejs/vite,0,0.61,0.654,0.61,0.64
