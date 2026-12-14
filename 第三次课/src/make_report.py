@@ -190,6 +190,8 @@ def main():
     add_par(doc, "基于 GitHub、npm 与 PyPI 多源数据的模型比较、改进与测试", CN, 12, False,
             WD_ALIGN_PARAGRAPH.CENTER, None, 0, 0, 4)
     add_par(doc, "梁钦胜    2415070111    24 计本班    人工智能学院 计算机科学与技术", CN, 10.5, False,
+            WD_ALIGN_PARAGRAPH.CENTER, None, 0, 0, 4)
+    add_par(doc, "代码仓库    https://github.com/LL124-Arch/scikit-learn", CN, 10.5, False,
             WD_ALIGN_PARAGRAPH.CENTER, None, 0, 0, 14)
 
     add_h1(doc, "一、建模任务与评价方式")
