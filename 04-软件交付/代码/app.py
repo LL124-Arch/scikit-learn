@@ -157,11 +157,13 @@ class GithubDialog(tk.Toplevel):
         if kind == "err":
             self.status.config(text="")
             messagebox.showerror("抓取失败", payload, parent=self)
+            self.after(200, self._poll)
             return
         good, errors = predictor.validate_rows([payload])
         if errors:
             self.status.config(text="")
             messagebox.showerror("数据不满足建模条件", "\n".join(errors), parent=self)
+            self.after(200, self._poll)
             return
         self.status.config(text=f"已抓取 {payload['full_name']}")
         self.on_ok(good[0])
