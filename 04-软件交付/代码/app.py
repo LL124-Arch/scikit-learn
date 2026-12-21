@@ -13,6 +13,20 @@ except ImportError:
     pass
 
 import pandas as pd
+import os
+
+# 个别机器上存在失效的字体目录，matplotlib 首次建字体缓存会因此报错，这里临时容错
+_listdir = os.listdir
+
+
+def _safe_listdir(path):
+    try:
+        return _listdir(path)
+    except OSError:
+        return []
+
+
+os.listdir = _safe_listdir
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from matplotlib.figure import Figure
 from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_score
@@ -20,6 +34,7 @@ from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_sc
 import charts
 import predictor
 from github_fetch import fetch_repo
+os.listdir = _listdir
 
 TITLE = "开源仓库热度预测系统"
 THRESHOLD_DEFAULT = 0.5

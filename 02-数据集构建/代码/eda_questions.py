@@ -1,11 +1,26 @@
 import json
 
+import os
+
+# 个别机器上存在失效的字体目录，matplotlib 首次建字体缓存会因此报错，这里临时容错
+_listdir = os.listdir
+
+
+def _safe_listdir(path):
+    try:
+        return _listdir(path)
+    except OSError:
+        return []
+
+
+os.listdir = _safe_listdir
 import matplotlib
 import numpy as np
 import pandas as pd
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+os.listdir = _listdir
 
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei", "DejaVu Sans"]
 plt.rcParams["axes.unicode_minus"] = False
