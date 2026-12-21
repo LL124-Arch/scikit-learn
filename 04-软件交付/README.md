@@ -93,3 +93,11 @@ iscc installer.iss
 
 - GitHub 在线获取走未认证公开接口，每小时限 60 次；网络不通或仓库不存在时给出明确提示。HTTPS 校验使用 Windows 系统证书库（truststore），校园网等带证书代理的环境下也能正常访问。
 - 模型与训练口径见「模型说明」页：样本 636 条、8 种语言，Jupyter Notebook 样本极少，判定在 75 分位阈值附近本身模糊，结果仅供立项与早期推广参考。
+
+## 运行环境与常见问题
+
+- **安装版不依赖 Python 环境**：运行时与全部第三方库已随 `_internal` 打包，目标机器只需 Windows 10/11 64 位；安装为 per-user，不需要管理员权限。机器上没装 Python、或 Python 版本不对，都不影响安装版运行。
+- **源码路线的版本要求**：Python 3.10~3.12（64 位，官方安装包自带 tkinter），`pip install -r requirements.txt` 后 `python app.py`。Python 过旧（如 3.7/3.8）会装不上依赖或报语法错，请升级 Python 或改用安装版。
+- **安全软件拦截**：若安装或启动时报解压/写入被拒绝（Permission denied 一类），把安装目录与安装程序加入火绒、360 等安全软件的信任区，或改用源码路线运行。
+- **32 位系统或非 Windows**：安装程序与 exe 仅支持 x64 Windows；源码本身跨平台，macOS/Linux 装好 Python 3.10+ 与依赖（含 tkinter）后同样可以 `python app.py`。
+- 演示机器若两条路线都受限，可对照根目录 `项目报告.docx` 用户手册一章的 10 张界面与向导图，功能、样例与测试指标均有书面记录。

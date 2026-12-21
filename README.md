@@ -276,6 +276,8 @@
 
 ## 五、如何运行
 
+安装版自带 Python 运行时与全部依赖库，目标机器无需安装 Python 或任何库（Windows 10/11 64 位）；源码路线的版本要求与常见问题见 `04-软件交付/README.md`。
+
 ```bash
 pip install -r requirements.txt
 ```
