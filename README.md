@@ -314,7 +314,6 @@ python 代码/improve_model.py     # → reports/improvement_comparison.csv
 python 代码/check_stability.py   # → reports/stability_rounds.csv、stability_summary.csv
 python 代码/final_model.py       # → models/rf_hot_model.joblib、reports/test_*.csv
 python 代码/make_figures.py      # → figures/fig1~fig6
-python 代码/make_report.py       # → 建模实验报告/建模实验报告-开源仓库热度预测.docx
 python 代码/predict_demo.py      # 加载已保存模型做预测示例
 ```
 
@@ -323,7 +322,6 @@ python 代码/predict_demo.py      # 加载已保存模型做预测示例
 ```bash
 cd ../04-软件交付/代码
 python app.py                    # 启动桌面应用
-python make_final_report.py      # 重新生成根目录 项目报告.docx（图在 ../figures）
 ```
 
 打包 exe 与安装程序的完整步骤见 `04-软件交付/README.md`。

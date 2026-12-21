@@ -18,7 +18,6 @@
 │   ├── check_stability.py    # 两套方案重新抽样五轮的稳定性检验
 │   ├── final_model.py        # 确定方案、测试集评价、保存模型
 │   ├── make_figures.py       # fig1~fig6，300 dpi
-│   ├── make_report.py        # 读取各步结果表生成建模实验报告 DOCX
 │   └── predict_demo.py       # 加载已保存模型做预测示例
 ├── data/input/               # 第二次课最终数据集副本与 D1 全量基线
 ├── models/
@@ -45,7 +44,6 @@ python 代码/improve_model.py     # → reports/improvement_comparison.csv
 python 代码/check_stability.py   # → reports/stability_rounds.csv、stability_summary.csv
 python 代码/final_model.py       # → models/rf_hot_model.joblib、reports/test_*.csv
 python 代码/make_figures.py      # → figures/fig1~fig6
-python 代码/make_report.py       # → 建模实验报告/建模实验报告-开源仓库热度预测.docx
 ```
 
 ## 主要结果

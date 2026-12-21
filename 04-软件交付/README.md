@@ -26,7 +26,6 @@
 │   ├── predictor.py          字段口径、校验、模型加载与预测
 │   ├── github_fetch.py       GitHub / npm / PyPI 在线抓取
 │   ├── charts.py             四张图表（matplotlib）
-│   ├── make_final_report.py  生成根目录 项目报告.docx
 │   ├── models/               入选模型与模型卡（与 03-建模实验 一致）
 │   ├── samples/样例数据.csv   16 条样例（8 语言 × 正负类各 1）
 │   ├── app.ico               应用图标
