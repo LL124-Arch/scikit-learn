@@ -425,8 +425,8 @@ def main():
     add_par(doc, "四是缺少时间维度。数据是单时点截面，模型看不到星标增长速度，对近期爆发的仓库系统性低估，案例 2 就是典型。")
     add_h2(doc, "5.6  模型保存与复现")
     add_par(doc, "入选模型连同预处理流水线一起保存为 models/rf_hot_model.joblib，同目录的 model_card.json 记录训练样本、输入字段、"
-                 "测试指标、用途与局限；src/predict_demo.py 给出加载与预测的示例。代码、结果表与图表都在仓库 "
-                 "https://github.com/LL124-Arch/scikit-learn 的「第三次课」目录下，按该目录 README 的顺序执行即可复现全部结果，"
+                 "测试指标、用途与局限；代码/predict_demo.py 给出加载与预测的示例。代码、结果表与图表都在仓库 "
+                 "https://github.com/LL124-Arch/scikit-learn 的「03-建模实验」目录下，按该目录 README 的顺序执行即可复现全部结果，"
                  "运行环境为 Python 3.13、scikit-learn 1.10、pandas 3.1，随机种子统一为 42。")
 
     doc.core_properties.author = "梁钦胜"

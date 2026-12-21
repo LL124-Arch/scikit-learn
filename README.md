@@ -4,7 +4,9 @@
 
 - 样本：8 个主流语言的 GitHub 仓库，快照日期 2026-11-30（UTC）
 - 标签：`label_hot = 1[stargazers_count >= star_q75_by_lang]`，即星标数不低于同语言样本的 75 分位
-- 进度：第一次课完成选题与数据采集，第二次课完成质量检查、多源整合、探索性分析与数据集构建，第三次课完成模型比较、参数调整、数据方案比较、案例分析与改进、稳定性检验与最终测试
+- 进度：第一次课完成选题与数据采集，第二次课完成质量检查、多源整合、探索性分析与数据集构建，第三次课完成模型比较、参数调整、数据方案比较、案例分析与改进、稳定性检验与最终测试，第四次课完成桌面应用、打包安装与最终项目报告
+- 仓库地址：https://github.com/LL124-Arch/scikit-learn
+- 最终报告：根目录 `项目报告.docx`（项目概述、用户手册、项目总结）
 
 ## 目录
 
@@ -12,30 +14,35 @@
 .
 ├── README.md
 ├── requirements.txt
-├── 第一次课/                     选题论证、三源采集、初版数据集
-│   ├── src/                      采集与建表脚本（5 个）
-│   ├── data/raw/                 4 个原始数据文件
-│   ├── data/processed/           合并表 repo_dataset.csv 及配套产物
+├── 项目报告.docx                  最终项目报告（概述、用户手册、总结）
+├── 01-选题与采集/                 选题论证、三源采集、初版数据集
+│   ├── 代码/                      采集与建表脚本（5 个）
+│   ├── data/raw/                  4 个原始数据文件
+│   ├── data/processed/            合并表 repo_dataset.csv 及配套产物
 │   └── 课题报告/开题报告-开源仓库热度预测.docx
-├── 第二次课/                     质量检查、整合核查、分析、数据集
-│   ├── src/                      分析脚本（5 个）
-│   ├── data/raw/                 原始数据副本，使本目录可独立运行
-│   ├── data/processed/           repo_clean.csv 与溯源样本
-│   ├── data/candidates/          六套候选数据集 D1~D6
-│   ├── data/final/               dataset.csv、fields.csv、splits.csv
-│   ├── figures/                  六张分析图（300 dpi）
-│   ├── reports/                  检查结果与分析发现
+├── 02-数据集构建/                 质量检查、整合核查、分析、数据集
+│   ├── 代码/                      分析脚本（5 个）
+│   ├── data/raw/                  原始数据副本，使本目录可独立运行
+│   ├── data/processed/            repo_clean.csv 与溯源样本
+│   ├── data/candidates/           六套候选数据集 D1~D6
+│   ├── data/final/                dataset.csv、fields.csv、splits.csv
+│   ├── figures/                   六张分析图（300 dpi）
+│   ├── reports/                   检查结果与分析发现
 │   └── 数据集报告/数据集报告-开源仓库热度预测.docx
-└── 第三次课/                     模型比较、改进、稳定性检验与最终模型
-    ├── src/                      建模脚本（10 个）
-    ├── data/input/               最终数据集副本与 D1 全量基线
-    ├── models/                   入选模型与模型卡
-    ├── figures/                  六张建模图（300 dpi）
-    ├── reports/                  各步结果表与逐样本预测
-    └── 建模实验报告/建模实验报告-开源仓库热度预测.docx
+├── 03-建模实验/                   模型比较、改进、稳定性检验与最终模型
+│   ├── 代码/                      建模脚本（11 个）
+│   ├── data/input/                最终数据集副本与 D1 全量基线
+│   ├── models/                    入选模型与模型卡
+│   ├── figures/                   六张建模图（300 dpi）
+│   ├── reports/                   各步结果表与逐样本预测
+│   └── 建模实验报告/建模实验报告-开源仓库热度预测.docx
+└── 04-软件交付/                   桌面应用、打包与安装程序
+    ├── 代码/                      应用源码、打包脚本、模型与样例
+    ├── figures/                   用户手册用界面与向导图（10 张）
+    └── README.md                  功能说明与完整打包步骤
 ```
 
-三个目录各自独立，脚本都以各自目录为工作目录运行。
+四个目录各自独立，脚本都以各自目录为工作目录运行。安装程序（.exe）随提交压缩包放在 `04-软件交付` 下，不入库。
 
 ---
 
@@ -58,11 +65,11 @@
 
 ### 1.3 初版数据集
 
-`第一次课/src/build_dataset.py` 把四个源合并成 1116 行 × 42 字段的建模表（`第一次课/data/processed/repo_dataset.csv`），并生成标签与标签索引。四个源之间用 `full_name`（形如 `owner/repo`）对齐，npm 与 PyPI 的关联键是仓库名去掉所有者后的包名候选；采集到的 28 条非目标语言记录在建表时已剔除。
+`01-选题与采集/代码/build_dataset.py` 把四个源合并成 1116 行 × 42 字段的建模表（`01-选题与采集/data/processed/repo_dataset.csv`），并生成标签与标签索引。四个源之间用 `full_name`（形如 `owner/repo`）对齐，npm 与 PyPI 的关联键是仓库名去掉所有者后的包名候选；采集到的 28 条非目标语言记录在建表时已剔除。
 
-初版探索（`第一次课/src/eda.py`）记录了三个印象：星标分布是极端长尾，均值远高于中位数；不同语言的星标量级差异很大，必须分语言看；生态数据的覆盖率明显偏低，多数仓库在 npm 或 PyPI 上找不到同名包。
+初版探索（`01-选题与采集/代码/eda.py`）记录了三个印象：星标分布是极端长尾，均值远高于中位数；不同语言的星标量级差异很大，必须分语言看；生态数据的覆盖率明显偏低，多数仓库在 npm 或 PyPI 上找不到同名包。
 
-本节报告：`第一次课/课题报告/开题报告-开源仓库热度预测.docx`。
+本节报告：`01-选题与采集/课题报告/开题报告-开源仓库热度预测.docx`。
 
 ---
 
@@ -74,7 +81,7 @@
 
 四个源共 1144 条仓库元数据、1128 条非空 README、71 条 npm 记录、39 条 PyPI 记录。元数据 20 个字段完整覆盖样本 100%，README 98.5%，简介 96.2%，许可证 81.0%，话题标签 72.8%，而 npm 与 PyPI 只有 22.4% 与 18.7%。
 
-`第二次课/src/check_quality.py` 写了 24 条检查规则，命中 15 条，按完整性、重复、格式单位、取值合理性四类归并，结果落在 `reports/quality_checks.csv`。实际发现的问题：
+`02-数据集构建/代码/check_quality.py` 写了 24 条检查规则，命中 15 条，按完整性、重复、格式单位、取值合理性四类归并，结果落在 `reports/quality_checks.csv`。实际发现的问题：
 
 | 问题 | 命中数 | 处理方式 |
 | --- | --- | --- |
@@ -89,11 +96,11 @@
 | 创建不足 365 天 | 481 条（43.1%） | 不删除，但观察期不足会让年龄变成强信号，候选方案中单列观察期过滤版 |
 | 全零或恒定字段（`archived`、`subscribers_count`） | 2 列 | 删除 |
 
-清洗后得到 **1092 行 × 43 字段**（`第二次课/data/processed/repo_clean.csv`），比合并表少 24 条。
+清洗后得到 **1092 行 × 43 字段**（`02-数据集构建/data/processed/repo_clean.csv`），比合并表少 24 条。
 
 ### 2.2 多源整合核查
 
-`第二次课/src/merge_check.py` 用 `full_name` 做主键、用包名变体做生态匹配，`validate="one_to_one"` 校验通过，合并前后行数都是 1092，没有因为匹配产生重复样本。
+`02-数据集构建/代码/merge_check.py` 用 `full_name` 做主键、用包名变体做生态匹配，`validate="one_to_one"` 校验通过，合并前后行数都是 1092，没有因为匹配产生重复样本。
 
 | 匹配方向 | 命中 | 覆盖率 |
 | --- | --- | --- |
@@ -162,7 +169,7 @@
 | `stargazers_count` / `star_q75_by_lang` | 快照星标数与所属语言阈值，仅用于生成标签 |
 | `label_hot` / `split` | 标签、划分标记 |
 
-本节报告：`第二次课/数据集报告/数据集报告-开源仓库热度预测.docx`。
+本节报告：`02-数据集构建/数据集报告/数据集报告-开源仓库热度预测.docx`。
 
 ---
 
@@ -247,13 +254,27 @@
 
 ### 3.7 入选模型
 
-`第三次课/models/rf_hot_model.joblib` 是带预处理流水线的随机森林（500 棵、不限深度、叶节点最小 1），`model_card.json` 记录训练样本、输入字段、测试指标、用途与局限。加载与预测见 `第三次课/src/predict_demo.py`。
+`03-建模实验/models/rf_hot_model.joblib` 是带预处理流水线的随机森林（500 棵、不限深度、叶节点最小 1），`model_card.json` 记录训练样本、输入字段、测试指标、用途与局限。加载与预测见 `03-建模实验/代码/predict_demo.py`。
 
-本节报告：`第三次课/建模实验报告/建模实验报告-开源仓库热度预测.docx`。
+本节报告：`03-建模实验/建模实验报告/建模实验报告-开源仓库热度预测.docx`。
 
 ---
 
-## 四、如何运行
+## 四、第四次课：桌面应用与软件交付
+
+把第三次课的入选模型封装成 Windows 桌面应用「开源仓库热度预测系统」（tkinter），并完成从源代码到安装程序的打包。
+
+- 数据输入三种：导入本地 CSV、手动录入表单、GitHub 在线获取（输入 owner/repo，按第一次课同口径派生 18 个入模字段）；缺列、取值不合法、读取失败都有明确提示。
+- 模型运行：加载 `04-软件交付/代码/models/rf_hot_model.joblib`，逐条给出预测概率与判定，界面注明含义（热门 = 预计进入同语言星标前 25%），阈值默认 0.5。
+- 可视化四项：预测概率直方图（带阈值线）、类别分布饼图、特征重要性条形图、实际与预测混淆矩阵，均带图例与坐标说明，由当前数据或运行结果生成。
+- 扩展功能：阈值滑杆 0.1~0.9 实时重算；含真实标签时状态栏显示准确率/精确率/召回率/F1；结果一键导出 CSV；内置模型说明页。
+- 打包：PyInstaller 目录模式（非单文件）构建 exe，Inno Setup 封装安装程序，lzma2/ultra64 固体压缩后 59.9 MB（<100 MB）；中文向导含选择安装位置与创建桌面快捷方式；样例随安装封装，安装后位于 `安装目录\samples\样例数据.csv`。
+
+完整打包命令见 `04-软件交付/README.md`；图文用户手册见根目录 `项目报告.docx` 第二部分。
+
+---
+
+## 五、如何运行
 
 ```bash
 pip install -r requirements.txt
@@ -262,40 +283,50 @@ pip install -r requirements.txt
 第一次课（原始数据已随仓库提交，复现时可跳过采集）：
 
 ```bash
-cd 第一次课
-python src/collect_github.py --per-lang 150   # 约 5~10 分钟，含限流退避
-python src/collect_npm.py
-python src/collect_pypi.py
-python src/build_dataset.py
-python src/eda.py
+cd 01-选题与采集
+python 代码/collect_github.py --per-lang 150   # 约 5~10 分钟，含限流退避
+python 代码/collect_npm.py
+python 代码/collect_pypi.py
+python 代码/build_dataset.py
+python 代码/eda.py
 ```
 
 第二次课，按顺序执行：
 
 ```bash
-cd ../第二次课
-python src/check_quality.py     # → data/processed/repo_clean.csv、reports/quality_checks.csv
-python src/merge_check.py       # → reports/merge_check.md、data/processed/integrated_sample.json
-python src/eda_questions.py     # → figures/fig1~fig6、reports/eda_findings.csv
-python src/build_candidates.py  # → data/candidates/D1~D6、reports/candidates.csv
-python src/build_final.py       # → data/final/dataset.csv、fields.csv、splits.csv
+cd ../02-数据集构建
+python 代码/check_quality.py     # → data/processed/repo_clean.csv、reports/quality_checks.csv
+python 代码/merge_check.py       # → reports/merge_check.md、data/processed/integrated_sample.json
+python 代码/eda_questions.py     # → figures/fig1~fig6、reports/eda_findings.csv
+python 代码/build_candidates.py  # → data/candidates/D1~D6、reports/candidates.csv
+python 代码/build_final.py       # → data/final/dataset.csv、fields.csv、splits.csv
 ```
 
 第三次课，按顺序执行：
 
 ```bash
-cd ../第三次课
-python src/compare_models.py    # → reports/model_comparison.csv、valid_predictions_initial.csv
-python src/tune_params.py       # → reports/tuning_results.csv、tuning_best.json
-python src/compare_data.py      # → reports/data_scheme_comparison.csv
-python src/analyze_cases.py     # → reports/valid_cases.csv、case_group_performance.csv
-python src/improve_model.py     # → reports/improvement_comparison.csv
-python src/check_stability.py   # → reports/stability_rounds.csv、stability_summary.csv
-python src/final_model.py       # → models/rf_hot_model.joblib、reports/test_*.csv
-python src/make_figures.py      # → figures/fig1~fig6
-python src/make_report.py       # → 建模实验报告/建模实验报告-开源仓库热度预测.docx
-python src/predict_demo.py      # 加载已保存模型做预测示例
+cd ../03-建模实验
+python 代码/compare_models.py    # → reports/model_comparison.csv、valid_predictions_initial.csv
+python 代码/tune_params.py       # → reports/tuning_results.csv、tuning_best.json
+python 代码/compare_data.py      # → reports/data_scheme_comparison.csv
+python 代码/analyze_cases.py     # → reports/valid_cases.csv、case_group_performance.csv
+python 代码/improve_model.py     # → reports/improvement_comparison.csv
+python 代码/check_stability.py   # → reports/stability_rounds.csv、stability_summary.csv
+python 代码/final_model.py       # → models/rf_hot_model.joblib、reports/test_*.csv
+python 代码/make_figures.py      # → figures/fig1~fig6
+python 代码/make_report.py       # → 建模实验报告/建模实验报告-开源仓库热度预测.docx
+python 代码/predict_demo.py      # 加载已保存模型做预测示例
 ```
+
+第四次课（图形界面，需带 tkinter 的 Python）：
+
+```bash
+cd ../04-软件交付/代码
+python app.py                    # 启动桌面应用
+python make_final_report.py      # 重新生成根目录 项目报告.docx（图在 ../figures）
+```
+
+打包 exe 与安装程序的完整步骤见 `04-软件交付/README.md`。
 
 读取最终数据集：
 
@@ -314,13 +345,13 @@ label = df["label_hot"]
 ```python
 import joblib, numpy as np, pandas as pd
 
-pipe = joblib.load("第三次课/models/rf_hot_model.joblib")
-df = pd.read_csv("第三次课/data/input/dataset.csv")
+pipe = joblib.load("03-建模实验/models/rf_hot_model.joblib")
+df = pd.read_csv("03-建模实验/data/input/dataset.csv")
 df["size_kb_log"] = np.log1p(df["size_kb"])
 df["prob"] = pipe.predict_proba(df)[:, 1]
 ```
 
-## 五、已知局限
+## 六、已知局限
 
 1. 生态数据覆盖率低（任一生态命中 110/1092，约 10.1%）。仓库名与包名不是一一对应，当前只做同名变体匹配加元数据反向核验；`has_npm`、`has_pypi` 只能反映「有无」，不能当作下载强度的连续度量。
 2. 单一快照，无法构造时间序列；后续可用 GH Archive 事件补齐月度星标增量，形成真正的增长预测。

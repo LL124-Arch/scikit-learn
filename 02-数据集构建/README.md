@@ -8,7 +8,7 @@
 
 ```
 第二次课/
-├── src/
+├── 代码/
 │   ├── check_quality.py     # 质量检查、清洗、汇总规则与命中项
 │   ├── merge_check.py       # 多源整合与匹配核查、溯源样本
 │   ├── eda_questions.py     # 六个分析问题的统计与图表
@@ -34,11 +34,11 @@
 cd 第二次课
 pip install -r ../requirements.txt
 
-python src/check_quality.py     # → data/processed/repo_clean.csv、reports/quality_checks.csv
-python src/merge_check.py       # → reports/merge_check.md、data/processed/integrated_sample.json
-python src/eda_questions.py     # → figures/fig1~fig6、reports/eda_findings.csv、reports/eda_stats.json
-python src/build_candidates.py  # → data/candidates/D1~D6、reports/candidates.csv
-python src/build_final.py       # → data/final/dataset.csv、fields.csv、splits.csv
+python 代码/check_quality.py     # → data/processed/repo_clean.csv、reports/quality_checks.csv
+python 代码/merge_check.py       # → reports/merge_check.md、data/processed/integrated_sample.json
+python 代码/eda_questions.py     # → figures/fig1~fig6、reports/eda_findings.csv、reports/eda_stats.json
+python 代码/build_candidates.py  # → data/candidates/D1~D6、reports/candidates.csv
+python 代码/build_final.py       # → data/final/dataset.csv、fields.csv、splits.csv
 ```
 
 ## 读取最终数据集

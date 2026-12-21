@@ -9,3 +9,7 @@ venv/
 *.log
 ~$*
 Thumbs.db
+build/
+dist/
+installer_output/
+*.spec

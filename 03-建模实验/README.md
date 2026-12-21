@@ -8,7 +8,7 @@
 
 ```
 第三次课/
-├── src/
+├── 代码/
 │   ├── common.py             # 数据读取、特征编码、评价指标等公共函数
 │   ├── compare_models.py     # 参照方法与六个模型的默认参数比较
 │   ├── tune_params.py        # 随机森林、梯度提升树、逻辑回归的参数网格
@@ -37,15 +37,15 @@
 cd 第三次课
 pip install -r ../requirements.txt
 
-python src/compare_models.py    # → reports/model_comparison.csv、valid_predictions_initial.csv
-python src/tune_params.py       # → reports/tuning_results.csv、tuning_best.json
-python src/compare_data.py      # → reports/data_scheme_comparison.csv
-python src/analyze_cases.py     # → reports/valid_cases.csv、case_group_performance.csv
-python src/improve_model.py     # → reports/improvement_comparison.csv
-python src/check_stability.py   # → reports/stability_rounds.csv、stability_summary.csv
-python src/final_model.py       # → models/rf_hot_model.joblib、reports/test_*.csv
-python src/make_figures.py      # → figures/fig1~fig6
-python src/make_report.py       # → 建模实验报告/建模实验报告-开源仓库热度预测.docx
+python 代码/compare_models.py    # → reports/model_comparison.csv、valid_predictions_initial.csv
+python 代码/tune_params.py       # → reports/tuning_results.csv、tuning_best.json
+python 代码/compare_data.py      # → reports/data_scheme_comparison.csv
+python 代码/analyze_cases.py     # → reports/valid_cases.csv、case_group_performance.csv
+python 代码/improve_model.py     # → reports/improvement_comparison.csv
+python 代码/check_stability.py   # → reports/stability_rounds.csv、stability_summary.csv
+python 代码/final_model.py       # → models/rf_hot_model.joblib、reports/test_*.csv
+python 代码/make_figures.py      # → figures/fig1~fig6
+python 代码/make_report.py       # → 建模实验报告/建模实验报告-开源仓库热度预测.docx
 ```
 
 ## 主要结果

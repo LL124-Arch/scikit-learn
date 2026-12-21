@@ -6,7 +6,7 @@
 
 ```
 第一次课/
-├── src/
+├── 代码/
 │   ├── collect_github.py   # 数据源一：仓库元数据 + README
 │   ├── collect_npm.py      # 数据源二：npm 包与下载量
 │   ├── collect_pypi.py     # 数据源三：PyPI 包与下载量
@@ -33,11 +33,11 @@
 cd 第一次课
 pip install -r ../requirements.txt
 
-python src/collect_github.py --per-lang 150   # 约 5~10 分钟，含限流退避
-python src/collect_npm.py
-python src/collect_pypi.py
-python src/build_dataset.py
-python src/eda.py
+python 代码/collect_github.py --per-lang 150   # 约 5~10 分钟，含限流退避
+python 代码/collect_npm.py
+python 代码/collect_pypi.py
+python 代码/build_dataset.py
+python 代码/eda.py
 ```
 
 采集脚本只访问公开接口，未使用代理、未绕过鉴权；GitHub 未认证搜索接口限流为每分钟 10 次，脚本串行请求并留 14 秒间隔，遇 403/429 退避重试。

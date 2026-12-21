@@ -1,0 +1,17 @@
+﻿full_name,language,owner_type,age_days,size_kb,topics_count,desc_len,readme_words,readme_has_badge,has_license,has_wiki,has_pages,has_discussions,readme_has_install,readme_truncated,readme_missing,description_missing,has_npm,has_pypi,stargazers_count,label_hot
+tensorflow/tensorflow,C++,Organization,4041,1453794,8,54,367.0,0,1,0,0,0,1,1,0,0,0,0,201858,1
+fibjs/fibjs,C++,Organization,4590,273263,4,60,81.0,0,0,1,0,1,0,0,0,0,0,0,3098,0
+avelino/awesome-go,Go,User,4530,13506,6,63,353.0,0,1,0,1,1,0,1,0,0,0,0,196784,1
+Clov614/SteamHostSync,Go,User,1684,351496,0,9,135.0,0,1,1,0,0,0,0,0,0,0,0,285,0
+NationalSecurityAgency/ghidra,Java,Organization,2831,417649,3,56,557.0,1,1,1,0,1,1,1,0,0,0,0,101729,1
+martinpaljak/GlobalPlatformPro,Java,User,4702,24630,6,52,188.0,0,1,1,0,1,0,0,0,0,0,0,961,0
+react/react,JavaScript,Organization,4938,1157267,6,47,467.0,0,1,0,1,0,1,1,0,0,1,0,252956,1
+owncloud/richdocuments,JavaScript,Organization,4011,21924,6,63,434.0,0,0,0,0,0,1,1,0,0,0,0,120,0
+anthropics/claude-cookbooks,Jupyter Notebook,Organization,1203,231699,0,89,335.0,0,1,1,0,0,0,1,0,0,0,0,55433,1
+QuantEcon/lecture-python.notebooks,Jupyter Notebook,Organization,2455,25526,0,42,14.0,0,0,1,0,0,0,0,0,0,0,0,237,0
+public-apis/public-apis,Python,Organization,3907,20298,13,30,251.0,0,1,0,0,0,0,1,0,0,0,0,502137,1
+liusida/top-100-comfyui,Python,User,915,7791,0,131,435.0,0,1,1,0,0,1,1,0,0,0,0,431,0
+farion1231/cc-switch,Rust,User,483,126031,19,140,511.0,0,1,1,0,1,1,1,0,0,0,0,158091,1
+ad-si/Woxi,Rust,User,817,448133,20,74,568.0,0,1,0,1,1,1,1,0,0,0,0,996,0
+freeCodeCamp/freeCodeCamp,TypeScript,Organization,4359,585946,15,111,417.0,0,1,0,0,0,0,1,0,0,0,0,459753,1
+harttle/liquidjs,TypeScript,User,3822,60781,4,85,450.0,0,1,0,1,1,1,0,0,0,1,0,1889,0
